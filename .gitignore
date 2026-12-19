@@ -1,0 +1,14 @@
+# Secrets & local env files (never commit!)
+.env
+.env.local
+.env*.local
+
+# Dependencies & Vercel local cache
+node_modules/
+.vercel/
+
+# Temp files
+tmp_uploads/
+__pycache__/
+
+.vercel

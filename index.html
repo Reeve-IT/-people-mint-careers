@@ -887,7 +887,8 @@ class Component extends DCLogic {
         return;
       }
       var endpoint = window.PM_CONFIG && window.PM_CONFIG.CV_FORM_ENDPOINT;
-      if (!endpoint || endpoint.indexOf('https://') !== 0) {
+      var isRelative = endpoint && endpoint.indexOf('/') === 0 && endpoint.indexOf('//') !== 0;
+      if (!endpoint || (endpoint.indexOf('https://') !== 0 && !isRelative)) {
         alert('CV submission is not configured yet. Please contact the website administrator.');
         return;
       }

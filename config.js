@@ -1,6 +1,5 @@
-// Configure the real CV submission endpoint before deployment.
-// Create a form endpoint with file-upload support (for example, Formspree)
-// and paste the endpoint URL below. Never put private API keys in this file.
+// Endpoint for the Vercel serverless CV mail dispatcher (api/cv.js).
+// On Vercel this resolves automatically on the same domain.
 window.PM_CONFIG = {
-  CV_FORM_ENDPOINT: "PASTE_YOUR_FORM_ENDPOINT_HERE"
+  CV_FORM_ENDPOINT: "/api/cv"
 };
