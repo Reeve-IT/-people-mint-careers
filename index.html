@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People-Mint — Homepage</title>
+<script src="assets/3cd96fb4-d4a8-45de-986b-db70e50d8e26.js"></script>
+<meta name="hz:slide-selector" content="[data-canvas-width]"><meta name="hz:canvas-width" content="1440"><meta name="hz:canvas-height" content="900"><link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+
+</helmet>
+
+<div class="px" data-canvas-width="1440" data-canvas-height="900" data-document-role="page" data-label="Homepage — Interactive (I'm Hiring / I'm a Candidate)">
+
+<!-- ================= HEADER ================= -->
+<header class="{{ headbarClass }}">
+  <div class="px-wrap px-header">
+    <a class="px-logo" href="#top" aria-label="People-Mint, HR Consulting Services — home">
+      <img src="assets/a576438c-eb11-418f-a629-529b56c0d2cc.png" alt="" width="62" height="62">
+      <span class="px-logo-text">
+        <span class="px-logo-name">People<span>-Mint</span></span>
+        <span class="px-logo-tag">HR Consulting Services</span>
+      </span>
+    </a>
+    <nav class="px-nav" aria-label="Main">
+      <ul>
+        <li><a class="{{ navModels }}" href="#top" sc-camel-on-click="{{ goHomeHire }}">Home</a></li>
+        <li><button type="button" class="{{ navAb }}" sc-camel-on-click="{{ openAbout }}">About Us</button></li>
+        <li><button type="button" class="{{ navInd }}" sc-camel-on-click="{{ openIndustries }}">Our Expertise</button></li>
+        <li><button type="button" class="{{ navProc }}" sc-camel-on-click="{{ openProcess }}">How We Work</button></li>
+        <li><button type="button" class="{{ navCt }}" sc-camel-on-click="{{ openEnquiry }}">Contact</button></li>
+      </ul>
+    </nav>
+    <button type="button" class="{{ teamCtaClass }}" sc-camel-on-click="{{ openTeam }}">Meet the Team <span class="px-arrow" aria-hidden="true">→</span></button>
+    <button type="button" class="px-burger" aria-label="Open menu" aria-haspopup="dialog" aria-expanded="{{ menuExpanded }}" sc-camel-on-click="{{ openMenu }}">
+      <svg width="22" height="22" sc-camel-view-box="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main class="px-main" id="top">
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+
+  <!-- ================= HERO: who we are + who are you ================= -->
+  <section class="px-hero" aria-labelledby="px-title" sc-camel-on-mouse-move="{{ onHeroMove }}" sc-camel-on-mouse-leave="{{ onHeroLeave }}">
+    <div class="px-scene" aria-hidden="true"><img class="px-scene-bg sw-r" src="assets/7d129640-504e-4f97-ad07-e6eb17df2e3b.png" alt="" decoding="async"><svg class="px-scene-rib sw-r" width="1200" height="704" sc-camel-view-box="0 0 1200 704"><defs><linearGradient id="pxrib" sc-camel-gradient-units="userSpaceOnUse" x1="154.9" y1="574.8" x2="1105.3" y2="56.0"><stop offset="0.000" stop-color="#4fc28f" stop-opacity="0.55"></stop><stop offset="0.108" stop-color="#55c784" stop-opacity="0.9"></stop><stop offset="0.259" stop-color="#8fd9b5" stop-opacity="0.75"></stop><stop offset="0.423" stop-color="#a7e3cf" stop-opacity="0.75"></stop><stop offset="0.543" stop-color="#7fd49b" stop-opacity="0.95"></stop><stop offset="0.633" stop-color="#5cc477" stop-opacity="1"></stop><stop offset="0.728" stop-color="#4fbf6a" stop-opacity="1"></stop><stop offset="0.809" stop-color="#6ccb84" stop-opacity="1"></stop><stop offset="0.846" stop-color="#9fe0b8" stop-opacity="0.95"></stop><stop offset="0.908" stop-color="#bfeedb" stop-opacity="0.75"></stop><stop offset="0.979" stop-color="#e2f8ef" stop-opacity="0"></stop></linearGradient><linearGradient id="pxribg" sc-camel-gradient-units="userSpaceOnUse" x1="154.9" y1="574.8" x2="1105.3" y2="56.0"><stop offset=".55" stop-color="#7fe0a6" stop-opacity="0"></stop><stop offset=".75" stop-color="#8fe3b0" stop-opacity=".45"></stop><stop offset=".92" stop-color="#c8f2dc" stop-opacity=".35"></stop><stop offset="1" stop-color="#ffffff" stop-opacity="0"></stop></linearGradient><filter id="pxribf" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur sc-camel-std-deviation="9"></feGaussianBlur></filter></defs><path d="M967.5 416.9 L970.8 412.3 L974.0 407.6 L977.1 402.9 L980.1 398.2 L983.2 393.5 L986.3 388.5 L989.3 383.4 L992.2 378.5 L994.9 373.6 L997.5 368.9 L1000.0 364.4 L1002.3 360.0 L1004.6 355.8 L1006.9 351.4 L1009.3 347.0 L1011.7 342.6 L1014.1 338.0 L1016.5 333.4 L1019.0 328.7 L1021.4 323.9 L1023.9 319.1 L1026.3 314.4 L1028.6 309.8 L1030.9 305.2 L1033.2 300.6 L1035.4 296.0 L1037.6 291.3 L1039.8 286.5 L1042.0 281.4 L1044.3 276.0 L1046.6 270.4 L1048.9 264.8 L1051.1 259.1 L1053.3 253.4 L1055.4 247.7 L1057.4 242.2 L1059.3 236.8 L1061.1 231.4 L1062.9 226.0 L1064.7 220.7 L1066.4 215.3 L1068.0 209.9 L1069.7 204.3 L1071.5 198.7 L1073.3 192.9 L1075.1 187.0 L1077.0 180.9 L1078.9 174.6 L1080.8 168.3 L1082.8 161.9 L1084.7 155.6 L1086.7 149.2 L1088.6 142.9 L1090.6 136.4 L1092.6 129.8 L1094.6 123.2 L1096.5 116.6 L1098.5 110.3 L1100.3 104.1 L1102.1 98.4 L1103.7 93.2 L1105.3 88.2 L1107.0 83.4 L1108.6 78.8 L1110.2 74.4 L1111.7 70.3 L1113.0 66.7 L1114.2 63.7 L1115.1 61.2 L1095.5 50.8 L1094.0 52.8 L1092.1 55.4 L1089.8 58.5 L1087.2 62.0 L1084.3 66.0 L1081.3 70.3 L1078.2 74.8 L1075.1 79.6 L1072.0 84.6 L1068.7 89.9 L1065.4 95.6 L1061.9 101.4 L1058.4 107.4 L1054.9 113.4 L1051.4 119.2 L1048.0 124.9 L1044.7 130.5 L1041.2 136.2 L1037.8 141.9 L1034.4 147.6 L1030.9 153.3 L1027.6 158.9 L1024.3 164.5 L1021.1 169.9 L1018.0 175.1 L1015.0 180.3 L1012.1 185.3 L1009.2 190.3 L1006.4 195.2 L1003.6 200.2 L1000.9 205.3 L998.2 210.5 L995.4 216.0 L992.8 221.5 L990.2 227.1 L987.7 232.6 L985.3 238.0 L982.9 243.2 L980.6 248.2 L978.4 253.0 L976.3 257.6 L974.2 262.1 L972.2 266.4 L970.3 270.5 L968.4 274.6 L966.4 278.6 L964.4 282.6 L962.3 286.5 L960.0 290.4 L957.7 294.3 L955.3 298.2 L952.7 302.2 L950.1 306.1 L947.5 310.2 L944.7 314.3 L942.0 318.6 L939.2 322.9 L936.4 327.3 L933.8 331.5 L931.2 335.5 L928.7 339.3 L926.2 343.0 L923.7 346.3 L921.1 349.5 L918.4 352.7 L915.5 356.0 L912.6 359.1 L909.6 362.0 L906.6 364.9Z" fill="url(#pxribg)" filter="url(#pxribf)"></path><path d="M154.8 577.4 L160.9 577.7 L169.0 578.2 L178.6 578.8 L189.4 579.5 L200.8 580.0 L212.4 580.5 L223.6 580.7 L234.2 580.7 L244.1 580.4 L254.1 579.9 L264.0 579.2 L274.0 578.3 L283.9 577.4 L293.8 576.3 L303.8 575.2 L313.7 574.1 L323.6 572.9 L333.5 571.5 L343.5 570.1 L353.4 568.6 L363.3 567.1 L373.2 565.5 L383.1 563.8 L393.0 562.2 L403.0 560.5 L412.9 558.7 L422.8 556.9 L432.7 555.0 L442.6 553.1 L452.5 551.2 L462.4 549.4 L472.3 547.7 L482.1 545.9 L492.0 544.3 L501.9 542.6 L511.8 541.0 L521.7 539.4 L531.6 537.8 L541.5 536.1 L551.4 534.5 L561.4 532.8 L571.3 531.0 L581.2 529.3 L591.1 527.6 L601.0 525.9 L611.0 524.1 L620.9 522.3 L630.8 520.6 L640.8 518.8 L651.0 516.9 L661.2 515.1 L671.4 513.3 L681.5 511.4 L691.4 509.6 L701.1 507.8 L710.4 506.0 L719.5 504.3 L728.5 502.6 L737.2 500.9 L745.8 499.2 L754.2 497.6 L762.3 495.9 L770.0 494.3 L777.4 492.6 L784.4 491.0 L791.0 489.4 L797.3 487.8 L803.2 486.2 L808.9 484.6 L814.5 483.0 L820.0 481.3 L825.5 479.6 L831.0 477.9 L836.3 476.3 L841.6 474.6 L846.9 472.8 L852.1 470.9 L857.3 468.9 L862.5 466.6 L867.7 464.2 L872.8 461.5 L877.8 458.7 L882.8 455.7 L887.5 452.6 L892.2 449.5 L896.8 446.3 L901.2 443.0 L905.5 439.8 L909.7 436.5 L913.9 433.2 L917.9 429.8 L921.9 426.3 L925.8 422.7 L929.6 419.1 L933.4 415.3 L937.0 411.5 L940.5 407.6 L943.9 403.6 L947.2 399.6 L950.4 395.5 L953.5 391.4 L956.5 387.2 L959.5 383.0 L962.4 378.7 L965.3 374.3 L968.1 369.8 L970.9 365.3 L973.5 360.8 L976.1 356.3 L978.6 351.9 L981.0 347.5 L983.5 343.2 L986.0 338.9 L988.4 334.6 L990.9 330.3 L993.4 325.9 L995.8 321.5 L998.2 317.1 L1000.6 312.6 L1003.0 308.1 L1005.3 303.6 L1007.5 299.2 L1009.7 294.8 L1011.9 290.4 L1014.0 286.0 L1016.1 281.4 L1018.3 276.7 L1020.5 271.8 L1022.7 266.6 L1025.0 261.2 L1027.3 255.7 L1029.6 250.1 L1031.8 244.4 L1034.1 238.8 L1036.3 233.3 L1038.4 227.8 L1040.5 222.5 L1042.6 217.2 L1044.6 211.9 L1046.7 206.7 L1048.7 201.4 L1050.8 196.0 L1052.9 190.5 L1055.0 184.9 L1057.3 179.1 L1059.6 173.1 L1061.9 167.1 L1064.3 160.9 L1066.6 154.8 L1069.0 148.6 L1071.4 142.4 L1073.8 136.3 L1076.1 130.1 L1078.5 123.7 L1081.0 117.3 L1083.4 110.9 L1085.8 104.6 L1088.1 98.6 L1090.3 93.0 L1092.4 87.8 L1094.5 82.9 L1096.6 78.1 L1098.6 73.5 L1100.6 69.2 L1102.4 65.3 L1104.0 61.8 L1105.4 58.9 L1106.4 56.6 L1104.1 55.4 L1102.8 57.5 L1101.1 60.3 L1099.1 63.5 L1096.8 67.2 L1094.3 71.3 L1091.7 75.6 L1089.1 80.2 L1086.5 84.9 L1083.8 90.0 L1081.0 95.4 L1078.0 101.2 L1075.0 107.2 L1072.0 113.3 L1068.9 119.5 L1065.9 125.6 L1062.9 131.5 L1059.9 137.3 L1056.9 143.2 L1053.9 149.1 L1050.9 155.0 L1047.9 160.9 L1045.0 166.7 L1042.1 172.4 L1039.4 177.9 L1036.6 183.3 L1034.0 188.6 L1031.4 193.8 L1028.9 198.9 L1026.4 204.0 L1023.9 209.1 L1021.5 214.2 L1019.0 219.5 L1016.5 224.9 L1014.1 230.4 L1011.6 236.0 L1009.2 241.6 L1006.9 247.1 L1004.5 252.5 L1002.2 257.7 L1000.0 262.6 L997.8 267.4 L995.7 272.0 L993.6 276.4 L991.6 280.8 L989.6 285.0 L987.5 289.2 L985.4 293.4 L983.2 297.6 L980.8 301.8 L978.5 306.0 L976.0 310.1 L973.5 314.3 L970.9 318.4 L968.3 322.6 L965.7 326.8 L963.1 331.1 L960.4 335.4 L957.8 339.8 L955.2 344.1 L952.6 348.3 L950.0 352.5 L947.4 356.5 L944.7 360.4 L941.9 364.2 L939.0 368.0 L936.1 371.7 L933.1 375.3 L930.0 378.8 L926.9 382.2 L923.7 385.6 L920.5 388.9 L917.2 392.2 L913.8 395.4 L910.3 398.5 L906.8 401.6 L903.2 404.6 L899.5 407.6 L895.7 410.7 L891.9 413.7 L887.9 416.7 L883.9 419.7 L879.8 422.8 L875.6 425.8 L871.4 428.8 L867.2 431.7 L862.9 434.5 L858.7 437.2 L854.5 439.8 L850.2 442.3 L845.9 444.7 L841.5 447.1 L837.0 449.4 L832.4 451.7 L827.6 454.0 L822.6 456.3 L817.5 458.7 L812.3 461.1 L807.2 463.5 L802.1 465.8 L796.9 468.1 L791.4 470.5 L785.7 472.8 L779.7 475.1 L773.1 477.4 L766.1 479.7 L758.7 482.0 L750.9 484.3 L742.8 486.6 L734.5 488.9 L725.9 491.2 L717.1 493.4 L708.2 495.7 L699.0 497.9 L689.4 500.1 L679.6 502.3 L669.6 504.4 L659.5 506.6 L649.4 508.7 L639.3 510.8 L629.3 512.8 L619.5 514.8 L609.6 516.8 L599.7 518.7 L589.8 520.6 L580.0 522.5 L570.1 524.3 L560.2 526.2 L550.3 527.9 L540.4 529.7 L530.5 531.4 L520.7 533.0 L510.8 534.6 L500.9 536.2 L490.9 537.8 L481.0 539.4 L471.1 541.1 L461.2 542.9 L451.3 544.8 L441.4 546.6 L431.5 548.5 L421.6 550.4 L411.7 552.2 L401.8 554.0 L391.9 555.7 L382.0 557.3 L372.1 558.9 L362.3 560.5 L352.4 562.1 L342.5 563.6 L332.6 565.0 L322.8 566.3 L312.9 567.5 L303.0 568.7 L293.1 569.7 L283.3 570.8 L273.4 571.7 L263.5 572.5 L253.7 573.2 L243.8 573.7 L234.0 574.1 L223.6 574.2 L212.5 574.2 L201.0 573.9 L189.7 573.5 L178.9 573.1 L169.3 572.7 L161.1 572.3 L155.0 572.1Z" fill="url(#pxrib)"></path><path d="M154.8 577.4 L160.9 577.7 L169.0 578.2 L178.6 578.8 L189.4 579.5 L200.8 580.0 L212.4 580.5 L223.6 580.7 L234.2 580.7 L244.1 580.4 L254.1 579.9 L264.0 579.2 L274.0 578.3 L283.9 577.4 L293.8 576.3 L303.8 575.2 L313.7 574.1 L323.6 572.9 L333.5 571.5 L343.5 570.1 L353.4 568.6 L363.3 567.1 L373.2 565.5 L383.1 563.8 L393.0 562.2 L403.0 560.5 L412.9 558.7 L422.8 556.9 L432.7 555.0 L442.6 553.1 L452.5 551.2 L462.4 549.4 L472.3 547.7 L482.1 545.9 L492.0 544.3 L501.9 542.6 L511.8 541.0 L521.7 539.4 L531.6 537.8 L541.5 536.1 L551.4 534.5 L561.4 532.8 L571.3 531.0 L581.2 529.3 L591.1 527.6 L601.0 525.9 L611.0 524.1 L620.9 522.3 L630.8 520.6 L640.8 518.8 L651.0 516.9 L661.2 515.1 L671.4 513.3 L681.5 511.4 L691.4 509.6 L701.1 507.8 L710.4 506.0 L719.5 504.3 L728.5 502.6 L737.2 500.9 L745.8 499.2 L754.2 497.6 L762.3 495.9 L770.0 494.3 L777.4 492.6 L784.4 491.0 L791.0 489.4 L797.3 487.8 L803.2 486.2 L808.9 484.6 L814.5 483.0 L820.0 481.3 L825.5 479.6 L831.0 477.9 L836.3 476.3 L841.6 474.6 L846.9 472.8 L852.1 470.9 L857.3 468.9 L862.5 466.6 L867.7 464.2 L872.8 461.5 L877.8 458.7 L882.8 455.7 L887.5 452.6 L892.2 449.5 L896.8 446.3 L901.2 443.0 L905.5 439.8 L909.7 436.5 L913.9 433.2 L917.9 429.8 L921.9 426.3 L925.8 422.7 L929.6 419.1 L933.4 415.3 L937.0 411.5 L940.5 407.6 L943.9 403.6 L947.2 399.6 L950.4 395.5 L953.5 391.4 L956.5 387.2 L959.5 383.0 L962.4 378.7 L965.3 374.3 L968.1 369.8 L970.9 365.3 L973.5 360.8 L976.1 356.3 L978.6 351.9 L981.0 347.5 L983.5 343.2 L986.0 338.9 L988.4 334.6 L990.9 330.3 L993.4 325.9 L995.8 321.5 L998.2 317.1 L1000.6 312.6 L1003.0 308.1 L1005.3 303.6 L1007.5 299.2 L1009.7 294.8 L1011.9 290.4 L1014.0 286.0 L1016.1 281.4 L1018.3 276.7 L1020.5 271.8 L1022.7 266.6 L1025.0 261.2 L1027.3 255.7 L1029.6 250.1 L1031.8 244.4 L1034.1 238.8 L1036.3 233.3 L1038.4 227.8 L1040.5 222.5 L1042.6 217.2 L1044.6 211.9 L1046.7 206.7 L1048.7 201.4 L1050.8 196.0 L1052.9 190.5 L1055.0 184.9 L1057.3 179.1 L1059.6 173.1 L1061.9 167.1 L1064.3 160.9 L1066.6 154.8 L1069.0 148.6 L1071.4 142.4 L1073.8 136.3 L1076.1 130.1 L1078.5 123.7 L1081.0 117.3 L1083.4 110.9 L1085.8 104.6 L1088.1 98.6 L1090.3 93.0 L1092.4 87.8 L1094.5 82.9 L1096.6 78.1 L1098.6 73.5 L1100.6 69.2 L1102.4 65.3 L1104.0 61.8 L1105.4 58.9 L1106.4 56.6 L1105.9 56.3 L1104.8 58.6 L1103.4 61.5 L1101.6 64.9 L1099.7 68.8 L1097.6 73.0 L1095.5 77.5 L1093.3 82.3 L1091.1 87.1 L1088.9 92.3 L1086.5 97.9 L1084.0 103.9 L1081.5 110.1 L1079.0 116.4 L1076.4 122.8 L1073.8 129.1 L1071.3 135.2 L1068.8 141.3 L1066.3 147.4 L1063.8 153.5 L1061.3 159.6 L1058.8 165.7 L1056.3 171.7 L1053.9 177.6 L1051.5 183.3 L1049.2 188.9 L1047.0 194.3 L1044.8 199.7 L1042.7 204.9 L1040.5 210.1 L1038.4 215.3 L1036.3 220.6 L1034.1 225.9 L1031.8 231.4 L1029.6 236.9 L1027.3 242.5 L1025.0 248.2 L1022.7 253.8 L1020.4 259.2 L1018.1 264.6 L1015.9 269.7 L1013.7 274.6 L1011.5 279.3 L1009.4 283.8 L1007.3 288.3 L1005.2 292.6 L1003.0 297.0 L1000.8 301.3 L998.5 305.7 L996.2 310.2 L993.8 314.6 L991.4 318.9 L988.9 323.3 L986.4 327.6 L983.9 331.9 L981.4 336.2 L978.9 340.5 L976.4 344.8 L973.9 349.2 L971.4 353.6 L968.8 358.0 L966.2 362.4 L963.5 366.8 L960.7 371.2 L957.8 375.5 L954.9 379.6 L951.9 383.7 L948.9 387.8 L945.8 391.8 L942.6 395.7 L939.4 399.6 L936.0 403.4 L932.5 407.2 L929.0 410.8 L925.3 414.4 L921.5 418.0 L917.7 421.4 L913.8 424.8 L909.8 428.1 L905.7 431.4 L901.6 434.6 L897.3 437.8 L893.0 441.0 L888.5 444.1 L883.9 447.3 L879.2 450.3 L874.5 453.2 L869.6 456.0 L864.7 458.7 L859.7 461.2 L854.7 463.4 L849.7 465.5 L844.7 467.5 L839.5 469.4 L834.3 471.2 L829.1 473.1 L823.7 474.9 L818.3 476.8 L812.9 478.6 L807.4 480.4 L801.8 482.1 L795.9 483.9 L789.8 485.6 L783.4 487.4 L776.5 489.2 L769.1 491.0 L761.5 492.8 L753.5 494.6 L745.2 496.4 L736.6 498.2 L727.9 500.0 L719.0 501.8 L709.9 503.7 L700.6 505.5 L690.9 507.4 L681.1 509.4 L671.0 511.3 L660.8 513.2 L650.6 515.1 L640.5 517.0 L630.5 518.8 L620.6 520.6 L610.7 522.5 L600.7 524.2 L590.8 526.0 L580.9 527.8 L571.0 529.5 L561.1 531.3 L551.2 533.0 L541.3 534.7 L531.4 536.3 L521.5 538.0 L511.6 539.6 L501.7 541.2 L491.8 542.8 L481.9 544.5 L472.0 546.2 L462.1 548.0 L452.2 549.8 L442.3 551.6 L432.4 553.5 L422.5 555.4 L412.6 557.2 L402.7 559.0 L392.8 560.7 L382.9 562.4 L373.0 564.0 L363.1 565.6 L353.2 567.1 L343.2 568.6 L333.3 570.1 L323.4 571.4 L313.5 572.6 L303.6 573.7 L293.7 574.9 L283.8 575.9 L273.8 576.8 L263.9 577.7 L254.0 578.4 L244.1 578.9 L234.1 579.2 L223.6 579.3 L212.4 579.1 L200.8 578.7 L189.5 578.1 L178.7 577.5 L169.0 577.0 L160.9 576.5 L154.8 576.2Z" fill="#ffffff" fill-opacity=".35"></path></svg><svg class="px-mswoosh" sc-camel-view-box="0 0 390 140" sc-camel-preserve-aspect-ratio="none"><defs><linearGradient id="pxmsw" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3B9E45" stop-opacity="0"></stop><stop offset=".3" stop-color="#4cc077" stop-opacity=".8"></stop><stop offset=".7" stop-color="#3fb85a" stop-opacity="1"></stop><stop offset="1" stop-color="#bfeedb" stop-opacity=".2"></stop></linearGradient><linearGradient id="pxmsww" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset=".6" stop-color="#fff" stop-opacity=".9"></stop><stop offset="1" stop-color="#fff" stop-opacity="0"></stop></linearGradient></defs><path d="M0 140C130 136 240 118 312 84C350 66 374 44 390 26L390 52C370 70 344 90 306 106C232 138 120 140 0 140Z" fill="url(#pxmsww)"></path><path d="M0 128C120 124 230 104 300 66C340 44 368 22 390 6L390 15C368 32 342 54 304 75C232 114 122 133 0 137Z" fill="url(#pxmsw)"></path></svg><svg class="px-scene-wave" sc-camel-view-box="0 0 720 210" sc-camel-preserve-aspect-ratio="none"><defs><linearGradient id="pxwv" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3e8fb" stop-opacity="1"></stop><stop offset=".5" stop-color="#d4effd" stop-opacity=".95"></stop><stop offset="1" stop-color="#e4f5fe" stop-opacity=".6"></stop></linearGradient><filter id="pxwvf" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur sc-camel-std-deviation="2.5"></feGaussianBlur></filter></defs><path d="M0 210C260 200 470 140 720 34L720 210Z" fill="url(#pxwv)"></path><path d="M0 210C260 200 470 140 720 34" fill="none" stroke="#fff" stroke-width="7" stroke-opacity=".9" filter="url(#pxwvf)"></path></svg></div>
+    
+    <div class="px-wrap px-hero-inner">
+      <div class="px-hero-copy">
+        <h1 class="px-h1" id="px-title">
+          <span class="px-line"><span class="d1">The right hire<span class="px-dot-o">.</span></span></span>
+          <span class="px-line px-rot" aria-live="polite"><span class="d2"><span class="{{ rotClass }}"><span class="px-rot-hl">{{ rotText }}</span></span></span></span>
+        </h1>
+        <p class="px-lede px-in d3">We've been in your chair. We know what's at stake. Because a successful<br class="px-brd"> hire isn't someone who joins. It's someone who makes a difference<br class="px-brd"> after joining.</p>
+      </div>
+      <div class="px-sc" role="group" aria-label="Why organisations trust People-Mint">
+        <div class="px-sc-stage">
+          <span class="px-sc-wide" aria-hidden="true"><img src="assets/89d7735b-2a08-44b3-b669-33695a45bf42.jpg" alt="" decoding="async"></span>
+          <span class="px-sc-img" aria-hidden="true"><img src="assets/89776221-25cd-418c-b0c6-e72aec9f2fa9.jpg" alt="" decoding="async"></span>
+          <svg class="px-sc-orb" sc-camel-view-box="0 0 600 420" fill="none" aria-hidden="true"><defs><linearGradient id="pxsg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ff5a8"></stop><stop offset="1" stop-color="#22b04f"></stop></linearGradient></defs>
+            <g transform="rotate(-3 300 210)"><ellipse class="px-sc-ringg" cx="300" cy="210" rx="300" ry="168" sc-camel-path-length="1"></ellipse><ellipse class="px-sc-ring" cx="300" cy="210" rx="300" ry="168" sc-camel-path-length="1"></ellipse><circle class="px-sc-dot" r="4.5"><animateMotion dur="10s" begin="2.2s" sc-camel-repeat-count="indefinite" path="M600 210a300 168 0 1 1-600 0a300 168 0 1 1 600 0"></animateMotion></circle></g>
+          </svg>
+          <span class="px-lens" aria-hidden="true"><i></i><i></i><i></i><i></i><b><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></b></span>
+          <div class="px-sc-box" style="left:208px;top:-6px;width:184px;--i:0;--w:2;--d:0;--sx:17px;--sy:135px;--sr:-4deg;--ss:.86"><span class="px-sc-ic" aria-hidden="true"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"></path></svg></span><b>63</b><span class="px-sc-l">Years of founders'<br class="px-brd"> experience</span></div>
+          <div class="px-sc-box" style="left:-74px;top:92px;width:184px;--i:1;--w:1;--d:4;--sx:259px;--sy:63px;--sr:-4deg;--ss:.86"><span class="px-sc-ic" aria-hidden="true"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"></circle><path d="M5 21v-2a7 7 0 0 1 14 0v2"></path><path d="m12 14 1.5 2.5L12 21l-1.5-4.5z"></path></svg></span><b>CHRO</b><span class="px-sc-l">Founders have sat in<br class="px-brd"> the CHRO chair</span></div>
+          <div class="px-sc-box" style="left:490px;top:92px;width:184px;--i:2;--w:3;--d:1;--sx:-260px;--sy:45px;--sr:-4deg;--ss:.86"><span class="px-sc-ic" aria-hidden="true"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1.5"></circle></svg></span><b>Right fit</b><span class="px-sc-l">Right candidate for<br class="px-brd"> the right job</span></div>
+          <div class="px-sc-box" style="left:-74px;top:216px;width:184px;--i:3;--w:0;--d:5;--sx:252px;--sy:-49px;--sr:-4deg;--ss:.86"><span class="px-sc-ic" aria-hidden="true"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 0 1-4 0v-.2a1.6 1.6 0 0 0-2.7-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.2A1.6 1.6 0 0 0 4.6 9a1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 9 4.6a1.6 1.6 0 0 0 1-1.5V3a2 2 0 0 1 4 0v.2a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8 1.6 1.6 0 0 0 1.5 1H21a2 2 0 0 1 0 4h-.2a1.6 1.6 0 0 0-1.4 1z"></path></svg></span><b>Process</b><span class="px-sc-l">Highly process-<br class="px-brd">oriented</span></div>
+          <div class="px-sc-box" style="left:490px;top:216px;width:184px;--i:4;--w:4;--d:2;--sx:-267px;--sy:-67px;--sr:-4deg;--ss:.86"><span class="px-sc-ic" aria-hidden="true"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg></span><b>100%</b><span class="px-sc-l">Screened by us<br class="px-brd"> before they reach you</span></div>
+          <div class="px-sc-box" style="left:208px;top:332px;width:184px;--i:5;--w:5;--d:3;--sx:-4px;--sy:-173px;--sr:-4deg;--ss:.86"><span class="px-sc-ic" aria-hidden="true"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 11 3.8A2 2 0 0 0 9.6 3H4v5.6A2 2 0 0 0 4.6 10l9.6 9.6a2 2 0 0 0 2.8 0l3.6-3.6a2 2 0 0 0 0-2.6z"></path><path d="M7.5 7.5h.01"></path></svg></span><b>Best</b><span class="px-sc-l">Competitive pricing<br class="px-brd"> in the industry</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="px-wrap px-sep px-in d3" aria-hidden="true"><span class="px-sep-dots"><i></i><i></i><i></i></span></div>
+
+  <div class="px-wrap px-aud">
+    <sc-if value="{{ isHire }}" hint-placeholder-val="{{ true }}"><h2 class="px-h2" id="px-models-title"><span>What are your <span class="px-green">hiring requirements?</span></span></h2></sc-if>
+    <sc-if value="{{ isCand }}" hint-placeholder-val="{{ false }}"><h2 class="px-h2" id="px-aud-cand"><span>Explore <span class="px-green">career opportunities</span></span></h2></sc-if>
+    <div class="px-switch-row">
+      <div class="{{ switchClass }}" role="tablist" aria-label="I'm here because" sc-camel-on-key-down="{{ onSwitchKey }}">
+            <span class="px-switch-thumb" aria-hidden="true"></span>
+            <button type="button" class="px-tab" role="tab" id="px-tab-hire" aria-controls="px-panel" aria-selected="{{ hireSel }}" sc-camel-tab-index="{{ hireTabIndex }}" sc-camel-on-click="{{ toHire }}">
+              <svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"></path></svg>
+              I'm Hiring
+            </button>
+            <button type="button" class="px-tab" role="tab" id="px-tab-cand" aria-controls="px-panel" aria-selected="{{ candSel }}" sc-camel-tab-index="{{ candTabIndex }}" sc-camel-on-click="{{ toCand }}">
+              <svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>
+              I'm a Candidate
+            </button>
+          </div>
+    </div>
+  </div>
+
+  <!-- ================= STAGE: shows only the chosen audience ================= -->
+  <div class="px-wrap px-stage" id="px-panel" role="tabpanel" aria-labelledby="{{ panelLabel }}">
+
+    <!-- I'm Hiring -->
+    <sc-if value="{{ isHire }}" hint-placeholder-val="{{ true }}">
+      <section class="px-swap" id="models" aria-labelledby="px-models-title">
+        <div class="px-cards">
+          <article class="px-card px-card-green" aria-labelledby="px-o1">
+            <div class="px-card-top">
+              <div class="px-icon px-icon-green" aria-hidden="true">
+                <svg width="40" height="40" sc-camel-view-box="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="24" cy="14" r="5"></circle><circle cx="11" cy="19" r="4"></circle><circle cx="37" cy="19" r="4"></circle><path d="M15 36c0-5 4-9 9-9s9 4 9 9"></path><path d="M4 35c0-4 3-7 7-7 1.6 0 3 .4 4.2 1.2"></path><path d="M44 35c0-4-3-7-7-7-1.6 0-3 .4-4.2 1.2"></path></svg>
+              </div>
+              <div>
+                <span class="px-tag">For 5+ recruitment requirements</span>
+                <h3 id="px-o1">Recruiter On-Premise</h3>
+              </div>
+            </div>
+            <ul class="px-ticks">
+              <li><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>A dedicated recruiter at your premises</li>
+              <li><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Monthly recruiter fee + placement fee</li>
+            </ul>
+            <button type="button" class="px-btn px-btn-green" aria-haspopup="dialog" sc-camel-on-click="{{ openOnprem }}">Explore Recruiter On-Premise <span class="px-arrow" aria-hidden="true">→</span></button>
+          </article>
+          <article class="px-card px-card-tint" aria-labelledby="px-o2">
+            <div class="px-card-top">
+              <div class="px-icon px-icon-blue" aria-hidden="true">
+                <svg width="40" height="40" sc-camel-view-box="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="24" cy="14" r="5"></circle><circle cx="11" cy="19" r="4"></circle><circle cx="37" cy="19" r="4"></circle><path d="M15 36c0-5 4-9 9-9s9 4 9 9"></path><path d="M4 35c0-4 3-7 7-7 1.6 0 3 .4 4.2 1.2"></path><path d="M44 35c0-4-3-7-7-7-1.6 0-3 .4-4.2 1.2"></path><path d="M13 38h22"></path></svg>
+              </div>
+              <div>
+                <span class="px-tag">For specific roles</span>
+                <h3 id="px-o2">Recruitment Services</h3>
+              </div>
+            </div>
+            <ul class="px-ticks">
+              <li><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>No monthly on-premise recruiter fee</li>
+              <li><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Placement fee only when the candidate joins</li>
+            </ul>
+            <button type="button" class="px-btn" aria-haspopup="dialog" sc-camel-on-click="{{ openServices }}">Explore Recruitment Services <span class="px-arrow" aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- I'm a Candidate -->
+    <sc-if value="{{ isCand }}" hint-placeholder-val="{{ false }}">
+      <section class="px-swap" id="candidates" aria-labelledby="px-cand-title">
+        <div class="px-card px-cand">
+          <div class="px-cand-body">
+            <span class="px-kicker">For candidates</span>
+            <h2 id="px-cand-title">Looking for Your <span class="px-green">Next Opportunity?</span></h2>
+            <sc-if value="{{ showCandForm }}" hint-placeholder-val="{{ true }}">
+            <form class="px-cform" sc-camel-on-submit="{{ onCandSubmit }}" sc-camel-no-validate="{{ true }}">
+              <div class="px-field">
+                <label for="px-c-name">Name <span class="px-req" aria-hidden="true">*</span></label>
+                <input class="px-input" id="px-c-name" name="cname" type="text" sc-camel-auto-complete="name" sc-camel-max-length="60" aria-required="true" sc-camel-on-blur="{{ onCandBlur }}" sc-camel-on-input="{{ onCandInput }}" aria-invalid="{{ cf.name.inv }}" aria-describedby="{{ cf.name.desc }}">
+                <sc-if value="{{ cf.name.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-ce-name">{{ cf.name.err }}</p></sc-if>
+              </div>
+              <div class="px-field">
+                <label for="px-c-func">Function you want to be hired in <span class="px-req" aria-hidden="true">*</span></label>
+                <input class="px-input" id="px-c-func" name="func" type="text" placeholder="e.g. HR, Finance, Sales" sc-camel-max-length="60" aria-required="true" sc-camel-on-blur="{{ onCandBlur }}" sc-camel-on-input="{{ onCandInput }}" aria-invalid="{{ cf.func.inv }}" aria-describedby="{{ cf.func.desc }}">
+                <sc-if value="{{ cf.func.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-ce-func">{{ cf.func.err }}</p></sc-if>
+              </div>
+              <div class="px-field">
+                <label for="px-c-phone">Phone number <span class="px-req" aria-hidden="true">*</span></label>
+                <input class="px-input" id="px-c-phone" name="cphone" type="tel" sc-camel-auto-complete="tel" placeholder="10-digit mobile number" sc-camel-max-length="16" sc-camel-input-mode="tel" aria-required="true" sc-camel-on-blur="{{ onCandBlur }}" sc-camel-on-input="{{ onCandInput }}" aria-invalid="{{ cf.phone.inv }}" aria-describedby="{{ cf.phone.desc }}">
+                <sc-if value="{{ cf.phone.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-ce-phone">{{ cf.phone.err }}</p></sc-if>
+              </div>
+              <div class="px-field">
+                <label for="px-c-email">Email <span class="px-req" aria-hidden="true">*</span></label>
+                <input class="px-input" id="px-c-email" name="cemail" type="text" sc-camel-input-mode="email" sc-camel-auto-complete="email" sc-camel-max-length="100" aria-required="true" sc-camel-on-blur="{{ onCandBlur }}" sc-camel-on-input="{{ onCandInput }}" aria-invalid="{{ cf.email.inv }}" aria-describedby="{{ cf.email.desc }}">
+                <sc-if value="{{ cf.email.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-ce-email">{{ cf.email.err }}</p></sc-if>
+              </div>
+              <div class="px-field px-cv">
+                <span class="px-flabel" id="px-c-cv-l">Your CV <span class="px-req" aria-hidden="true">*</span></span>
+                <label class="px-file" for="px-c-cv" data-bad="{{ cf.cv.inv }}">
+                  <input id="px-c-cv" name="cv" type="file" accept=".pdf,.doc,.docx" sc-camel-on-change="{{ onCandFile }}" aria-labelledby="px-c-cv-l" aria-invalid="{{ cf.cv.inv }}" aria-describedby="{{ cf.cv.desc }}">
+                  <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.4 11.1-9.2 9.2a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"></path></svg>
+                  <span class="px-file-name">{{ cvLabel }}</span>
+                  <span class="px-file-btn">Choose file</span>
+                </label>
+                <sc-if value="{{ cf.cv.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-ce-cv">{{ cf.cv.err }}</p></sc-if>
+              </div>
+              <div class="px-cform-foot">
+                <button type="submit" class="px-btn">Submit Profile <span class="px-arrow" aria-hidden="true">→</span></button>
+              </div>
+            </form>
+            </sc-if>
+            <sc-if value="{{ showCandOk }}" hint-placeholder-val="{{ false }}">
+              <div class="px-cand-ok" role="status"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Thank you, {{ candName }}. Your profile has been received.</span></div>
+            </sc-if>
+          </div>
+          <div class="px-cand-photo"><img src="assets/b954e902-1199-49a4-b913-258f81640478.png" alt="Smiling young professional in a bright office"></div>
+        </div>
+      </section>
+    </sc-if>
+
+  </div>
+</sc-if>
+<!-- ================= ABOUT PAGE ================= -->
+<sc-if value="{{ isAbPage }}" hint-placeholder-val="{{ false }}">
+<div class="pm-tp pm-ab" id="about">
+  <div class="pm-tp-wrap">
+    <button type="button" class="pm-back px-in d0" sc-camel-on-click="{{ goHomeHire }}"><span class="px-arrow" aria-hidden="true">←</span> Back to home</button>
+    <header class="pm-tp-head px-in d1">
+      <h1 class="pm-tp-title">About <span class="pm-blue">People Mint</span></h1>
+    </header>
+    <div class="pm-ab-vm">
+      <section class="pm-ab-card px-in d2" aria-labelledby="pm-ab-v">
+        <div class="pm-ab-head"><span class="pm-ab-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><h2 id="pm-ab-v">Our vision</h2></div>
+        <p class="pm-ab-vision">Where talent is minted to build the teams that build India’s growing enterprises — one right hire at a time.</p>
+      </section>
+      <section class="pm-ab-card pm-ab-card-b px-in d3" aria-labelledby="pm-ab-m">
+        <div class="pm-ab-head"><span class="pm-ab-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"></path><path d="M4 4h12l-2 4 2 4H4"></path></svg></span><h2 id="pm-ab-m">Our mission</h2></div>
+        <p class="pm-ab-mission">We give growing enterprises one trusted partner for every hiring need — building a ready talent repository that cuts time-to-hire, placing quality people with 95%+ accuracy, and earning a leading share of hiring across the industries we serve.</p>
+      </section>
+    </div>
+    <h2 class="pm-ab-sub px-in d4">Our goals</h2>
+    <ul class="pm-ab-goals"><li class="pm-ab-goal px-in d5"><span class="pm-ab-gk">Repository &amp; speed</span><p class="pm-ab-gt">A ready pool of pre-assessed talent, so clients hire in days, not months — and get their time back for the business.</p></li><li class="pm-ab-goal px-in d6"><span class="pm-ab-gk">Market share</span><p class="pm-ab-gt">20% hiring share in seven focus industries: Manufacturing, Building Materials, Oil &amp; Gas, Heavy Engineering, IT, Finance and Medical Devices.</p></li><li class="pm-ab-goal px-in d7"><span class="pm-ab-gk">One-point solution</span><p class="pm-ab-gt">One partner for the whole hiring journey — role design, benchmarking, sourcing, assessment, offer and onboarding.</p></li><li class="pm-ab-goal px-in d8"><span class="pm-ab-gk">Quality</span><p class="pm-ab-gt">95%+ quality hires — measured on fit, performance and 12-month retention.</p></li></ul>
+    <section class="pm-hw-band pm-ab-band px-in d9" aria-label="Next steps">
+      <div class="pm-careers-deco" aria-hidden="true"><div class="pm-careers-arc"></div><div class="pm-careers-arc2"></div></div>
+      <p class="pm-hw-band-t">See who leads People Mint, or tell us what you're hiring for.</p>
+      <div class="pm-tp-actions">
+        <button type="button" class="px-btn" sc-camel-on-click="{{ openTeam }}">Meet the Team <span class="px-arrow" aria-hidden="true">→</span></button>
+        <button type="button" class="px-btn pm-btn-outline" sc-camel-on-click="{{ openEnquiry }}">Discuss Your Hiring <span class="px-arrow" aria-hidden="true">→</span></button>
+      </div>
+    </section>
+  </div>
+</div>
+</sc-if>
+<!-- ================= CONTACT PAGE ================= -->
+<sc-if value="{{ isCtPage }}" hint-placeholder-val="{{ false }}">
+<div class="pm-tp pm-ct" id="contact">
+  <div class="pm-tp-wrap">
+    <button type="button" class="pm-back px-in d0" sc-camel-on-click="{{ goHomeHire }}"><span class="px-arrow" aria-hidden="true">←</span> Back to home</button>
+    <div class="pm-ct-grid">
+      <div class="pm-ct-intro px-in d1">
+        <span class="pm-eyebrow">Employer enquiry</span>
+        <h1 class="pm-tp-title">Discuss your <span class="pm-blue">hiring requirements</span></h1>
+        <p class="pm-hw-lede">Tell us what you need. We'll recommend a suitable recruitment model.</p>
+        <p class="pm-ct-label">Choose a recruitment model</p>
+        <div class="pm-ct-models" role="group" aria-label="Recruitment model">
+          <button type="button" class="{{ ctOnClass }}" aria-pressed="{{ ctOnPressed }}" sc-camel-on-click="{{ pickOnprem }}"><span class="pm-ct-mi"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"></circle><circle cx="17" cy="8" r="2.5"></circle><path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1"></path><path d="M15 14.5a4 4 0 0 1 6 3.5v1"></path></svg></span><span><span class="pm-ct-mt">For 5+ recruitment requirements</span><b>Recruiter On-Premise</b></span></button>
+          <button type="button" class="{{ ctSvClass }}" aria-pressed="{{ ctSvPressed }}" sc-camel-on-click="{{ pickServices }}"><span class="pm-ct-mi"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path><path d="M8.5 11h5M11 8.5v5"></path></svg></span><span><span class="pm-ct-mt">For specific roles</span><b>Recruitment Services</b></span></button>
+        </div>
+        <p class="pm-ct-tip">Not sure yet? Leave it on "Not sure yet — please advise" and we'll recommend one.</p>
+      </div>
+      <div class="pm-ct-card px-in d3">
+        <sc-if value="{{ showPageForm }}" hint-placeholder-val="{{ true }}">
+          <form class="px-form" sc-camel-on-submit="{{ onSubmit }}" sc-camel-no-validate="{{ true }}">
+          <div class="px-field">
+            <label for="px-f-name">Name</label>
+            <input class="px-input" id="px-f-name" name="name" type="text" sc-camel-auto-complete="name" aria-invalid="{{ f.name.inv }}" aria-describedby="{{ f.name.desc }}">
+            <sc-if value="{{ f.name.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-name">{{ f.name.err }}</p></sc-if>
+          </div>
+          <div class="px-field">
+            <label for="px-f-company">Company</label>
+            <input class="px-input" id="px-f-company" name="company" type="text" sc-camel-auto-complete="organization" aria-invalid="{{ f.company.inv }}" aria-describedby="{{ f.company.desc }}">
+            <sc-if value="{{ f.company.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-company">{{ f.company.err }}</p></sc-if>
+          </div>
+          <div class="px-field">
+            <label for="px-f-email">Work email</label>
+            <input class="px-input" id="px-f-email" name="email" type="text" sc-camel-input-mode="email" sc-camel-auto-complete="email" aria-invalid="{{ f.email.inv }}" aria-describedby="{{ f.email.desc }}">
+            <sc-if value="{{ f.email.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-email">{{ f.email.err }}</p></sc-if>
+          </div>
+          <div class="px-field">
+            <label for="px-f-phone">Phone number</label>
+            <input class="px-input" id="px-f-phone" name="phone" type="tel" sc-camel-auto-complete="tel" aria-invalid="{{ f.phone.inv }}" aria-describedby="{{ f.phone.desc }}">
+            <sc-if value="{{ f.phone.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-phone">{{ f.phone.err }}</p></sc-if>
+          </div>
+          <div class="px-field full">
+            <label for="px-f-model">Recruitment requirement</label>
+            <div class="px-select">
+              <sc-raw-select class="px-input" id="px-f-model" name="model" value="{{ model }}" sc-camel-on-change="{{ onModel }}">
+                <option value="Recruiter On-Premise">Recruiter On-Premise (5+ requirements)</option>
+                <option value="Recruitment Services">Recruitment Services (specific roles)</option>
+                <option value="Not sure yet">Not sure yet — please advise</option>
+              </sc-raw-select>
+              <svg width="12" height="8" sc-camel-view-box="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </div>
+          </div>
+          <div class="px-field full">
+            <label for="px-f-details">Hiring details</label>
+            <textarea class="px-input" id="px-f-details" name="details" rows="4" aria-invalid="{{ f.details.inv }}" aria-describedby="{{ detailsDesc }}"></textarea>
+            <p class="px-hint" id="px-h-details">Tip: share 3–5 priority roles, hiring locations and expected volumes.</p>
+            <sc-if value="{{ f.details.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-details">{{ f.details.err }}</p></sc-if>
+          </div>
+          <div class="px-form-foot">
+            <button type="submit" class="px-btn px-btn-block pm-ct-send">Send Enquiry <span class="px-arrow" aria-hidden="true">→</span></button>
+          </div>
+        </form>
+        </sc-if>
+        <sc-if value="{{ showPageSuccess }}" hint-placeholder-val="{{ false }}">
+          <div class="px-success pm-ct-ok" role="status">
+            <div class="px-success-icon" aria-hidden="true"><svg width="26" height="26" sc-camel-view-box="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+            <h2 class="pm-hw-h">Thank you, {{ sentName }}.</h2>
+            <p>Your enquiry about <strong>{{ sentModel }}</strong> has been received.</p>
+            <p>[Client to confirm next steps and expected response time.]</p>
+            <button type="button" class="px-btn" sc-camel-on-click="{{ goHomeHire }}">Back to home <span class="px-arrow" aria-hidden="true">→</span></button>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </div>
+</div>
+</sc-if>
+<!-- ================= OUR EXPERTISE PAGE ================= -->
+<sc-if value="{{ isExPage }}" hint-placeholder-val="{{ false }}">
+<div class="pm-tp pm-ex" id="our-expertise">
+  <div class="pm-tp-wrap">
+    <button type="button" class="pm-back px-in d0" sc-camel-on-click="{{ goHomeHire }}"><span class="px-arrow" aria-hidden="true">←</span> Back to home</button>
+    <header class="pm-tp-head px-in d1">
+      <span class="pm-eyebrow">Our expertise</span>
+      <h1 class="pm-tp-title">Sector understanding improves <span class="pm-blue">talent decisions</span></h1>
+      <p class="pm-hw-lede">Effective recruitment starts with understanding the industry, the role and the relevant talent market.</p>
+    </header>
+    <section class="pm-ex-sectors" aria-labelledby="pm-ex-s">
+      <h2 class="pm-ex-sub px-in d2" id="pm-ex-s">Industries we have worked in</h2>
+      <ul class="pm-ex-grid"><li class="pm-ex-tile px-in d2"><span class="pm-ex-ic"><svg width="30" height="30" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l5 3V10l5 3V6l8 4v11z"></path><path d="M3 21h18"></path></svg></span><span class="pm-ex-name">Manufacturing</span></li><li class="pm-ex-tile px-in d2"><span class="pm-ex-ic"><svg width="30" height="30" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"></path></svg></span><span class="pm-ex-name">Heavy Engineering</span></li><li class="pm-ex-tile px-in d3"><span class="pm-ex-ic"><svg width="30" height="30" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"></rect><path d="M3 9h18M3 14h18M9 4v5M15 9v5M9 14v6"></path></svg></span><span class="pm-ex-name">Building Materials</span></li><li class="pm-ex-tile px-in d3"><span class="pm-ex-ic"><svg width="30" height="30" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"></path></svg></span><span class="pm-ex-name">Oil &amp; Gas</span></li><li class="pm-ex-tile px-in d4"><span class="pm-ex-ic"><svg width="30" height="30" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg></span><span class="pm-ex-name">IT &amp; Technology</span></li><li class="pm-ex-tile px-in d4"><span class="pm-ex-ic"><svg width="30" height="30" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span><span class="pm-ex-name">Finance</span></li><li class="pm-ex-tile px-in d5"><span class="pm-ex-ic"><svg width="30" height="30" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"></path></svg></span><span class="pm-ex-name">Medical Devices</span></li><li class="pm-ex-tile px-in d5"><span class="pm-ex-ic"><svg width="30" height="30" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 20V9l7-5 7 5v11"></path><path d="M10 20v-5h4v5"></path></svg></span><span class="pm-ex-name">Growing SMEs</span></li></ul>
+    </section>
+    <ul class="pm-ex-bens" aria-label="What sector understanding gives you"><li class="pm-ex-ben px-in d6"><span class="pm-ex-bi"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></span><span>Relevant role knowledge.</span></li><li class="pm-ex-ben px-in d7"><span class="pm-ex-bi"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></span><span>Better candidate conversations.</span></li><li class="pm-ex-ben px-in d8"><span class="pm-ex-bi"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></span><span>Stronger shortlists.</span></li></ul>
+    <section class="pm-hw-band px-in d8" aria-label="Get started">
+      <div class="pm-careers-deco" aria-hidden="true"><div class="pm-careers-arc"></div><div class="pm-careers-arc2"></div></div>
+      <p class="pm-hw-band-t">We use varied talent-sourcing approaches, matched to each role and talent market.</p>
+      <div class="pm-tp-actions">
+        <button type="button" class="px-btn" sc-camel-on-click="{{ openEnquiry }}">Discuss Your Hiring <span class="px-arrow" aria-hidden="true">→</span></button>
+        <button type="button" class="px-btn pm-btn-outline" sc-camel-on-click="{{ goHomeHire }}">Choose a Hiring Model <span class="px-arrow" aria-hidden="true">→</span></button>
+      </div>
+    </section>
+  </div>
+</div>
+</sc-if>
+<!-- ================= HOW WE WORK PAGE ================= -->
+<sc-if value="{{ isProcPage }}" hint-placeholder-val="{{ false }}">
+<div class="pm-tp pm-hw" id="how-we-work">
+  <div class="pm-tp-wrap">
+    <button type="button" class="pm-back px-in d0" sc-camel-on-click="{{ goHomeHire }}"><span class="px-arrow" aria-hidden="true">←</span> Back to home</button>
+    <header class="pm-tp-head px-in d1">
+      <span class="pm-eyebrow">How we work</span>
+      <h1 class="pm-tp-title">Not more CVs. <span class="pm-blue">The right candidate.</span></h1>
+      <p class="pm-hw-lede">We focus on the quality of the decision — not just the speed of the shortlist.</p>
+    </header>
+    <section class="pm-hw-flow" aria-label="Our 7-step recruitment process">
+      <ol class="pm-hw-steps"><li class="pm-hw-step px-in d2"><span class="pm-hw-n">1</span><span class="pm-hw-st">Understand the role</span><span class="pm-hw-sd">Role and business requirement</span></li><li class="pm-hw-step px-in d3"><span class="pm-hw-n">2</span><span class="pm-hw-st">Define criteria</span><span class="pm-hw-sd">Role expectations and assessment criteria</span></li><li class="pm-hw-step px-in d4"><span class="pm-hw-n">3</span><span class="pm-hw-st">Map talent</span><span class="pm-hw-sd">Relevant talent and candidate pipeline</span></li><li class="pm-hw-step px-in d5"><span class="pm-hw-n">4</span><span class="pm-hw-st">Source &amp; assess</span><span class="pm-hw-sd">Suitable candidates</span></li><li class="pm-hw-step px-in d6"><span class="pm-hw-n">5</span><span class="pm-hw-st">Interview &amp; select</span><span class="pm-hw-sd">Interviews and selection coordinated</span></li><li class="pm-hw-step px-in d7"><span class="pm-hw-n">6</span><span class="pm-hw-st">Offer &amp; joining</span><span class="pm-hw-sd">Offer, joining and follow-up managed</span></li><li class="pm-hw-step px-in d8"><span class="pm-hw-n">7</span><span class="pm-hw-st">Review quality</span><span class="pm-hw-sd">Hiring quality and feedback</span></li></ol>
+    </section>
+    <div class="pm-hw-row">
+      <section class="pm-hw-card pm-hw-card-green px-in d6" aria-labelledby="pm-hw-q">
+        <span class="pm-tag">Quality framework</span>
+        <h2 class="pm-hw-h" id="pm-hw-q">Our 95%+ quality-hire objective</h2>
+        <p class="pm-hw-p">We define hiring quality with you upfront, then review outcomes — rather than relying on CV volume alone.</p>
+        <ul class="pm-hw-q"><li><span class="pm-hw-qi"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></span><span><b>Role fit</b><span>Clear scorecards and requirements</span></span></li><li><span class="pm-hw-qi"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg></span><span><b>Assessment</b><span>Skills, experience and behaviour</span></span></li><li><span class="pm-hw-qi"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M19 8v6M22 11h-6"></path></svg></span><span><b>Joining</b><span>Offer acceptance and joining follow-through</span></span></li><li><span class="pm-hw-qi"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg></span><span><b>Retention</b><span>90-day retention and manager feedback</span></span></li></ul>
+        <p class="pm-hw-note">95%+ is a target, not a claim of independently verified historical performance.</p>
+      </section>
+      <section class="pm-hw-card px-in d7" aria-labelledby="pm-hw-e">
+        <span class="pm-tag">Engagement</span>
+        <h2 class="pm-hw-h" id="pm-hw-e">From first conversation to first shortlist</h2>
+        <ul class="pm-hw-e"><li><span class="pm-hw-en">01</span><span><b>Discover</b><span>Understand vacancies, locations, compensation and priorities.</span></span></li><li><span class="pm-hw-en">02</span><span><b>Design</b><span>Agree role profiles, assessment criteria and delivery model.</span></span></li><li><span class="pm-hw-en">03</span><span><b>Deliver</b><span>Build pipeline, shortlist and coordinate decisions.</span></span></li><li><span class="pm-hw-en">04</span><span><b>Improve</b><span>Review quality, turnaround, joining and feedback.</span></span></li></ul>
+      </section>
+    </div>
+    <section class="pm-hw-band px-in d8" aria-label="Get started">
+      <div class="pm-careers-deco" aria-hidden="true"><div class="pm-careers-arc"></div><div class="pm-careers-arc2"></div></div>
+      <p class="pm-hw-band-t"><b>A simple starting point:</b> share 3–5 priority roles for a recruitment review.</p>
+      <div class="pm-tp-actions">
+        <button type="button" class="px-btn" sc-camel-on-click="{{ openEnquiry }}">Discuss Your Hiring <span class="px-arrow" aria-hidden="true">→</span></button>
+        <button type="button" class="px-btn pm-btn-outline" sc-camel-on-click="{{ goHomeHire }}">Choose a Hiring Model <span class="px-arrow" aria-hidden="true">→</span></button>
+      </div>
+    </section>
+  </div>
+</div>
+</sc-if>
+<sc-if value="{{ isTeam }}" hint-placeholder-val="{{ false }}">
+<div class="pm-tp" id="team">
+  <div class="pm-tp-wrap">
+    <button type="button" class="pm-back px-in d0" sc-camel-on-click="{{ goHomeHire }}"><span class="px-arrow" aria-hidden="true">←</span> Back to home</button>
+
+    <header class="pm-tp-head px-in d1">
+      <span class="pm-eyebrow">The people behind People Mint</span>
+      <h1 class="pm-tp-title">Meet the <span class="pm-blue">Team</span></h1>
+    </header>
+
+    <div class="pm-profiles">
+      <article class="pm-profile pm-profile-green px-in d2" aria-labelledby="pm-p-tk">
+        <img class="pm-profile-photo" src="assets/83d621c8-631c-4dfb-b350-6dc6b1544a72.jpg" alt="Tushhar Kokane">
+        <div>
+          <span class="pm-tag">Founder</span>
+          <h2 class="pm-profile-name" id="pm-p-tk">Tushhar Kokane</h2>
+          <p class="pm-profile-role">Founder, People Mint</p>
+          <ul class="pm-chips">
+            <li class="pm-chip">20+ years in HR</li>
+            <li class="pm-chip">Plant, Corporate &amp; Sales HR</li>
+            <li class="pm-chip">Saint-Gobain · Mott MacDonald · LifeWear</li>
+          </ul>
+          <p class="pm-profile-bio">Tushhar brings 20+ years of HR experience across plant, corporate and sales HR, with emphasis on strategic HR and employee relations, talent management, talent acquisition, organisation development, compensation &amp; benefits and employment compliance.</p>
+          <p class="pm-profile-bio">He has set up a greenfield plant and a new company with its corporate office and plant, led capability-building and HRMS implementations, and built teams across India, Bahrain and Oman.</p>
+        </div>
+      </article>
+
+      <article class="pm-profile px-in d3" aria-labelledby="pm-p-vi">
+        <img class="pm-profile-photo" src="assets/0363c5e7-4cb8-43a3-94e9-37facb6be135.jpg" alt="Vishwanathan Iyer">
+        <div>
+          <span class="pm-tag">Co-Founder</span>
+          <h2 class="pm-profile-name" id="pm-p-vi">Vishwanathan Iyer</h2>
+          <p class="pm-profile-role">Co-Founder, People Mint</p>
+          <ul class="pm-chips">
+            <li class="pm-chip">21+ years in HR</li>
+            <li class="pm-chip">18 years in Group HR, Saint-Gobain India</li>
+            <li class="pm-chip">Total Rewards · M&amp;A Integration</li>
+          </ul>
+          <p class="pm-profile-bio">Vishwanathan brings 21+ years of HR experience across Total Rewards, M&amp;A and HR integration, performance management, organisation design, HR transformation and international mobility.</p>
+          <p class="pm-profile-bio">He spent 18 years in Group HR at Saint-Gobain India, an organisation of 10,000+ employees, most recently as Head – Total Reward &amp; International Mobility, and was accountable for two M&amp;A integrations.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="pm-tp-bottom">
+
+    <section class="pm-tp-band px-in d7" aria-label="Our positioning">
+      <div class="pm-careers-deco" aria-hidden="true"><div class="pm-careers-arc"></div><div class="pm-careers-arc2"></div></div>
+      <div class="pm-tp-band-text"><p class="pm-tp-quote">The Right Hire, <span class="pm-blue">Not Just the Next One.</span></p>
+      <span class="pm-tp-cite">— People Mint</span></div>
+      <div class="pm-tp-actions">
+        <button type="button" class="px-btn" sc-camel-on-click="{{ goHomeHire }}">Choose a Hiring Model <span class="px-arrow" aria-hidden="true">→</span></button>
+      </div>
+    </section>
+    </div>
+  </div>
+</div>
+</sc-if>
+</main>
+
+<!-- ================= SIDE PANELS (same animation, close and focus trap for all) ================= -->
+<sc-if value="{{ isOpen }}" hint-placeholder-val="{{ false }}">
+<div class="{{ backdropClass }}" sc-camel-on-click="{{ onBackdrop }}" sc-camel-on-key-down="{{ onKey }}">
+  <div class="{{ drawerClass }}" role="dialog" aria-modal="true" aria-labelledby="px-d-title" sc-camel-tab-index="-1">
+    <button type="button" class="px-close" aria-label="Close" sc-camel-on-click="{{ close }}">
+      <svg width="20" height="20" sc-camel-view-box="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+    </button>
+
+    <!-- Recruiter On-Premise -->
+    <sc-if value="{{ showOnprem }}" hint-placeholder-val="{{ false }}">
+      <div>
+        <span class="px-kicker">For 5+ recruitment requirements</span>
+        <h2 class="px-d-title" id="px-d-title">Recruiter On-Premise</h2>
+        <p class="px-d-lede">A dedicated recruiter working at your premises, exclusively focused on your recruitment.</p>
+        <div class="px-d-sec">
+          <h3>Suited to</h3>
+          <ul class="px-list">
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Organisations with 5 or more recruitment requirements</li>
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Teams that need consistent, dedicated recruitment capacity</li>
+          </ul>
+        </div>
+        <div class="px-d-sec">
+          <h3>Commercials</h3>
+          <div class="px-price">
+            <div class="px-price-big g">₹20,000<small>per recruiter / month</small></div>
+            <p class="px-fee-head">+ Plus placement fee per successful hire</p>
+            <dl class="px-tiers">
+              <div><dt>Up to ₹6 lakh annual CTC</dt><dd>₹25,000 per successful hire</dd></div>
+              <div><dt>Above ₹6 lakh annual CTC</dt><dd>6% of annual CTC</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="px-d-sec">
+          <h3>Terms</h3>
+          <ul class="px-list">
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Fee applies when the candidate joins</li>
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Payment within 30 days</li>
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>30-day replacement commitment, subject to agreed terms</li>
+          </ul>
+        </div>
+        <button type="button" class="px-btn px-btn-green px-btn-block px-d-cta" sc-camel-on-click="{{ enquireOnprem }}">Discuss Recruiter On-Premise <span class="px-arrow" aria-hidden="true">→</span></button>
+      </div>
+    </sc-if>
+
+    <!-- Recruitment Services -->
+    <sc-if value="{{ showServices }}" hint-placeholder-val="{{ false }}">
+      <div>
+        <span class="px-kicker">For specific roles</span>
+        <h2 class="px-d-title" id="px-d-title">Recruitment Services</h2>
+        <p class="px-d-lede">Our team recruits for each role. No monthly on-premise recruiter charge.</p>
+        <div class="px-d-sec">
+          <h3>Suited to</h3>
+          <ul class="px-list">
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Organisations hiring for specific roles</li>
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Recruitment support without a dedicated on-premise recruiter</li>
+          </ul>
+        </div>
+        <div class="px-d-sec">
+          <h3>Commercials</h3>
+          <div class="px-price">
+            <div class="px-price-big">No monthly fee</div>
+            <p class="px-fee-head">Placement fee per successful hire</p>
+            <dl class="px-tiers">
+              <div><dt>Up to ₹6 lakh annual CTC</dt><dd>₹25,000 per successful hire</dd></div>
+              <div><dt>Above ₹6 lakh annual CTC</dt><dd>7% of annual CTC</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="px-d-sec">
+          <h3>Terms</h3>
+          <ul class="px-list">
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Fee applies when the candidate joins</li>
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Payment within 30 days</li>
+            <li><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>30-day replacement commitment, subject to agreed terms</li>
+          </ul>
+        </div>
+        <button type="button" class="px-btn px-btn-block px-d-cta" sc-camel-on-click="{{ enquireServices }}">Discuss Recruitment Services <span class="px-arrow" aria-hidden="true">→</span></button>
+      </div>
+    </sc-if>
+
+    <!-- Industries -->
+    <sc-if value="{{ showIndustries }}" hint-placeholder-val="{{ false }}">
+      <div>
+        <span class="px-kicker">Multi-industry recruitment expertise</span>
+        <h2 class="px-d-title" id="px-d-title">Sector understanding improves talent decisions</h2>
+        <p class="px-d-lede">Effective recruitment starts with understanding the industry, the role and the relevant talent market.</p>
+        <ul class="px-ind-grid">
+          <li><span class="px-ind-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l5 3V10l5 3V6l8 4v11z"></path><path d="M3 21h18"></path></svg></span>Manufacturing</li>
+          <li><span class="px-ind-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"></path></svg></span>Heavy Engineering</li>
+          <li><span class="px-ind-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"></rect><path d="M3 9h18M3 14h18M9 4v5M15 9v5M9 14v6"></path></svg></span>Building Materials</li>
+          <li><span class="px-ind-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"></path></svg></span>Oil &amp; Gas</li>
+          <li><span class="px-ind-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg></span>IT &amp; Technology</li>
+          <li><span class="px-ind-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span>Finance</li>
+          <li><span class="px-ind-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"></path></svg></span>Medical Devices</li>
+          <li><span class="px-ind-ic"><svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 20V9l7-5 7 5v11"></path><path d="M10 20v-5h4v5"></path></svg></span>Growing SMEs</li>
+        </ul>
+        <p class="px-note">Relevant role knowledge. Better candidate conversations. Stronger shortlists. We use varied talent-sourcing approaches, matched to each role and talent market.</p>
+        <button type="button" class="px-btn px-d-cta" sc-camel-on-click="{{ openEnquiry }}">Discuss Your Hiring <span class="px-arrow" aria-hidden="true">→</span></button>
+      </div>
+    </sc-if>
+
+    <!-- How we work (horizontal process) -->
+    <sc-if value="{{ showProcess }}" hint-placeholder-val="{{ false }}">
+      <div>
+        <span class="px-kicker">Process orientation</span>
+        <h2 class="px-d-title" id="px-d-title">Not more CVs. The right candidate.</h2>
+        <p class="px-d-lede">We focus on the quality of the decision — not just the speed of the shortlist.</p>
+        <ol class="px-steps">
+          <li><span class="px-step-n">1</span><span><span class="px-step-t">Understand the role</span><span class="px-step-d">Role and business requirement</span></span></li>
+          <li><span class="px-step-n">2</span><span><span class="px-step-t">Define criteria</span><span class="px-step-d">Role expectations and assessment criteria</span></span></li>
+          <li><span class="px-step-n">3</span><span><span class="px-step-t">Map talent</span><span class="px-step-d">Relevant talent and candidate pipeline</span></span></li>
+          <li><span class="px-step-n">4</span><span><span class="px-step-t">Source &amp; assess</span><span class="px-step-d">Suitable candidates</span></span></li>
+          <li><span class="px-step-n">5</span><span><span class="px-step-t">Interview &amp; select</span><span class="px-step-d">Interviews and selection coordinated</span></span></li>
+          <li><span class="px-step-n">6</span><span><span class="px-step-t">Offer &amp; joining</span><span class="px-step-d">Offer, joining and follow-up managed</span></span></li>
+          <li><span class="px-step-n">7</span><span><span class="px-step-t">Review quality</span><span class="px-step-d">Hiring quality and feedback</span></span></li>
+        </ol>
+        <ul class="px-pillars">
+          <li><b>Role clarity</b><span>Role, grade and pay agreed before sourcing</span></li>
+          <li><b>Structured assessment</b><span>Skills, experience and behaviour</span></li>
+          <li><b>Senior HR judgement</b><span>Leadership perspective beyond CV matching</span></li>
+          <li><b>End-to-end ownership</b><span>One partner from briefing to onboarding</span></li>
+        </ul>
+        <p class="px-goal"><b>Our 95%+ quality-hire objective</b> — a target we work towards with each client, not a claim of independently verified historical performance.</p>
+        <button type="button" class="px-btn px-d-cta" sc-camel-on-click="{{ openEnquiry }}">Discuss Your Hiring <span class="px-arrow" aria-hidden="true">→</span></button>
+      </div>
+    </sc-if>
+
+    <!-- Enquiry -->
+    <sc-if value="{{ showForm }}" hint-placeholder-val="{{ false }}">
+      <div>
+        <span class="px-kicker">Employer enquiry</span>
+        <h2 class="px-d-title" id="px-d-title">Discuss your hiring requirements</h2>
+        <p class="px-d-lede">Tell us what you need. We'll recommend a suitable recruitment model.</p>
+        <form class="px-form" sc-camel-on-submit="{{ onSubmit }}" sc-camel-no-validate="{{ true }}">
+          <div class="px-field">
+            <label for="px-f-name">Name</label>
+            <input class="px-input" id="px-f-name" name="name" type="text" sc-camel-auto-complete="name" data-autofocus="true" aria-invalid="{{ f.name.inv }}" aria-describedby="{{ f.name.desc }}">
+            <sc-if value="{{ f.name.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-name">{{ f.name.err }}</p></sc-if>
+          </div>
+          <div class="px-field">
+            <label for="px-f-company">Company</label>
+            <input class="px-input" id="px-f-company" name="company" type="text" sc-camel-auto-complete="organization" aria-invalid="{{ f.company.inv }}" aria-describedby="{{ f.company.desc }}">
+            <sc-if value="{{ f.company.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-company">{{ f.company.err }}</p></sc-if>
+          </div>
+          <div class="px-field">
+            <label for="px-f-email">Work email</label>
+            <input class="px-input" id="px-f-email" name="email" type="text" sc-camel-input-mode="email" sc-camel-auto-complete="email" aria-invalid="{{ f.email.inv }}" aria-describedby="{{ f.email.desc }}">
+            <sc-if value="{{ f.email.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-email">{{ f.email.err }}</p></sc-if>
+          </div>
+          <div class="px-field">
+            <label for="px-f-phone">Phone number</label>
+            <input class="px-input" id="px-f-phone" name="phone" type="tel" sc-camel-auto-complete="tel" aria-invalid="{{ f.phone.inv }}" aria-describedby="{{ f.phone.desc }}">
+            <sc-if value="{{ f.phone.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-phone">{{ f.phone.err }}</p></sc-if>
+          </div>
+          <div class="px-field full">
+            <label for="px-f-model">Recruitment requirement</label>
+            <div class="px-select">
+              <sc-raw-select class="px-input" id="px-f-model" name="model" value="{{ model }}" sc-camel-on-change="{{ onModel }}">
+                <option value="Recruiter On-Premise">Recruiter On-Premise (5+ requirements)</option>
+                <option value="Recruitment Services">Recruitment Services (specific roles)</option>
+                <option value="Not sure yet">Not sure yet — please advise</option>
+              </sc-raw-select>
+              <svg width="12" height="8" sc-camel-view-box="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </div>
+          </div>
+          <div class="px-field full">
+            <label for="px-f-details">Hiring details</label>
+            <textarea class="px-input" id="px-f-details" name="details" rows="4" aria-invalid="{{ f.details.inv }}" aria-describedby="{{ detailsDesc }}"></textarea>
+            <p class="px-hint" id="px-h-details">Tip: share 3–5 priority roles, hiring locations and expected volumes.</p>
+            <sc-if value="{{ f.details.has }}" hint-placeholder-val="{{ false }}"><p class="px-error" id="px-e-details">{{ f.details.err }}</p></sc-if>
+          </div>
+          <div class="px-form-foot">
+            <button type="submit" class="px-btn px-btn-block">Send Enquiry <span class="px-arrow" aria-hidden="true">→</span></button>
+          </div>
+        </form>
+      </div>
+    </sc-if>
+
+    <!-- Enquiry: success -->
+    <sc-if value="{{ showSuccess }}" hint-placeholder-val="{{ false }}">
+      <div class="px-success" role="status">
+        <div class="px-success-icon" aria-hidden="true"><svg width="26" height="26" sc-camel-view-box="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+        <h2 class="px-d-title" id="px-d-title">Thank you, {{ sentName }}.</h2>
+        <p>Your enquiry about <strong>{{ sentModel }}</strong> has been received.</p>
+        <p>[Client to confirm next steps and expected response time.]</p>
+        <button type="button" class="px-btn px-d-cta" sc-camel-on-click="{{ close }}">Close</button>
+      </div>
+    </sc-if>
+
+    <!-- Menu (tablet / phone) -->
+    <sc-if value="{{ showMenu }}" hint-placeholder-val="{{ false }}">
+      <nav aria-labelledby="px-d-title">
+        <h2 class="px-sr" id="px-d-title">Menu</h2>
+        <ul class="px-menu-list">
+          <li><a class="px-menu-link" href="#top" sc-camel-on-click="{{ menuHire }}">Home</a></li>
+          <li><button type="button" class="px-menu-link" sc-camel-on-click="{{ openAbout }}">About Us</button></li>
+          <li><button type="button" class="px-menu-link" sc-camel-on-click="{{ openIndustries }}">Our Expertise</button></li>
+          <li><button type="button" class="px-menu-link" sc-camel-on-click="{{ openProcess }}">How We Work</button></li>
+          <li><button type="button" class="px-menu-link" sc-camel-on-click="{{ openEnquiry }}">Contact</button></li>
+        </ul>
+        <button type="button" class="px-btn px-btn-block" sc-camel-on-click="{{ openTeam }}">Meet the Team <span class="px-arrow" aria-hidden="true">→</span></button>
+      </nav>
+    </sc-if>
+  </div>
+</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1500,&quot;height&quot;:900}}">
+var PX_FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
+class Component extends DCLogic {
+  constructor() {
+    super(...arguments);
+    this.state = Object.assign({}, this.state || {}, {
+      page: 'home', rot: 0, aud: 'hire', panel: null, closing: false, slide: 0, flip: false,
+      model: 'Not sure yet', errors: {}, sent: false, sentName: '', sentModel: '', cErr: {}, cSent: false, cName: '', cvName: ''
+    });
+    var self = this;
+
+    /* Trust carousel: one credential at a time, auto-rotating, pauses on hover / open panel */
+    this.slides = [
+      { kick: 'Experience', cap: 'Experience', main: '20', suf: '+', word: false,
+        label: 'Years of HR leadership', sub: 'Senior HR leaders with two decades of corporate experience behind every search.' },
+      { kick: 'Reach', cap: 'Industries', main: '8', suf: '', word: false,
+        label: 'Industries we recruit for', sub: 'From manufacturing and engineering to IT, finance and growing SMEs.',
+        action: 'See all industries', fn: 'openIndustries' },
+      { kick: 'Method', cap: 'Process', main: '7', suf: '-step', word: false,
+        label: 'Structured recruitment process', sub: 'A defined method from role brief through to joining and review.',
+        action: 'See the process', fn: 'openProcess' },
+      { kick: 'Pricing', cap: 'Pricing', main: 'Transparent', suf: '', word: true,
+        label: 'Commercial models', sub: 'Clear fees agreed before we start — no surprises at placement.' },
+      { kick: 'Portfolio', cap: 'Portfolio', main: '4', suf: '', word: false,
+        label: 'Organisations in our portfolio', sub: 'Saint-Gobain · LifeWear · CNZ Bearings · Richhen Engineers.' }
+    ];
+    this.carPaused = false;
+    this.setSlide = function (i, manual) {
+      var n = (i + self.slides.length) % self.slides.length;
+      self.setState({ slide: n, flip: !self.state.flip });
+      if (manual) self.restartCar();
+    };
+    this.go0 = function () { self.setSlide(0, true); };
+    this.go1 = function () { self.setSlide(1, true); };
+    this.go2 = function () { self.setSlide(2, true); };
+    this.go3 = function () { self.setSlide(3, true); };
+    this.go4 = function () { self.setSlide(4, true); };
+    this.carEnter = function () { self.carPaused = true; };
+    this.carLeave = function () { self.carPaused = false; };
+    this.carReduce = function () {
+      try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; }
+    };
+    this.carTick = function () {
+      if (self.carReduce()) return;
+      if (self.carPaused || self.state.panel) return;
+      self.setSlide(self.state.slide + 1, false);
+    };
+    this.startCar = function () {
+      if (self.carReduce()) return;
+      self.carTimer = setInterval(self.carTick, 4800);
+    };
+    this.restartCar = function () {
+      clearInterval(self.carTimer);
+      self.startCar();
+    };
+
+    this.focusables = function (root) {
+      if (!root) return [];
+      return Array.prototype.slice.call(root.querySelectorAll(PX_FOCUSABLE)).filter(function (el) {
+        return el.offsetParent !== null || el === document.activeElement;
+      });
+    };
+    this.focusFirst = function () {
+      setTimeout(function () {
+        var d = document.querySelector('.px-drawer');
+        if (!d) return;
+        var t = d.querySelector('[data-autofocus]') || self.focusables(d)[0] || d;
+        t.focus();
+      }, 30);
+    };
+    this.open = function (panel, extra) {
+      if (!self.state.panel) self.lastFocus = document.activeElement;
+      clearTimeout(self.closeT);
+      document.body.style.overflow = 'hidden';
+      self.setState(Object.assign({ panel: panel, closing: false, errors: {}, sent: false }, extra || {}), self.focusFirst);
+    };
+    this.close = function () {
+      if (!self.state.panel || self.state.closing) return;
+      self.setState({ closing: true });
+      self.closeT = setTimeout(function () {
+        self.setState({ panel: null, closing: false, errors: {}, sent: false });
+        document.body.style.overflow = '';
+        var lf = self.lastFocus;
+        if (lf && lf.focus && document.contains(lf)) lf.focus();
+        self.lastFocus = null;
+      }, 200);
+    };
+    this.closeNow = function () {
+      clearTimeout(self.closeT);
+      document.body.style.overflow = '';
+      self.lastFocus = null;
+      self.setState({ panel: null, closing: false, errors: {}, sent: false });
+    };
+    this.onBackdrop = function (e) { if (e.target === e.currentTarget) self.close(); };
+    this.onKey = function (e) {
+      if (e.key === 'Escape' || e.key === 'Esc') { e.preventDefault(); e.stopPropagation(); self.close(); return; }
+      if (e.key !== 'Tab') return;
+      var d = document.querySelector('.px-drawer');
+      var f = self.focusables(d);
+      if (!f.length) { e.preventDefault(); return; }
+      var first = f[0], last = f[f.length - 1], a = document.activeElement;
+      if (e.shiftKey && (a === first || a === d)) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && a === last) { e.preventDefault(); first.focus(); }
+    };
+    this.onFocusIn = function (e) {
+      if (!self.state.panel) return;
+      var d = document.querySelector('.px-drawer');
+      if (d && !d.contains(e.target)) { var f = self.focusables(d); (f[0] || d).focus(); }
+    };
+
+    /* Audience switch: one experience at a time */
+    this.setAud = function (aud) { if (self.state.aud !== aud) self.setState({ aud: aud }); };
+    this.toHire = function () { self.setAud('hire'); };
+    this.afterPage = function () {   // new page in the DOM: scroll to top, re-watch sizes, re-fit
+      try { window.scrollTo(0, 0); } catch (e) {}
+      if (window.ResizeObserver && self.ro) { self.ro.disconnect(); ['.px-stage', '.px-hero', '.px-aud', '.pm-tp'].forEach(function (q) { var el = document.querySelector(q); if (el) self.ro.observe(el); }); }
+      var f = self.fit; f(); requestAnimationFrame(f); setTimeout(f, 120); setTimeout(f, 400); setTimeout(f, 900);
+    };
+    this.goPage = function (pg, extra) {
+      clearTimeout(self.closeT);
+      document.body.style.overflow = '';     // release the menu's scroll lock when it closes by changing page
+      self.lastFocus = null;
+      var st = { page: pg, panel: null, closing: false }; for (var k in (extra || {})) st[k] = extra[k];
+      self.setState(st, function () { requestAnimationFrame(self.afterPage); });
+      setTimeout(self.afterPage, 60);
+    };
+    this.openTeam = function () { self.goPage('team'); };
+    this.openAbout = function () { self.goPage('about'); };
+    this.goHomeHire = function (e) { if (e && e.preventDefault) e.preventDefault(); self.goPage('home', { aud: 'hire' }); };
+    this.toCand = function () { self.setAud('cand'); };
+    this.onSwitchKey = function (e) {
+      var k = e.key;
+      if (k !== 'ArrowLeft' && k !== 'ArrowRight' && k !== 'Home' && k !== 'End') return;
+      e.preventDefault();
+      var next = (k === 'ArrowLeft' || k === 'Home') ? 'hire' : 'cand';
+      self.setAud(next);
+      setTimeout(function () { var t = document.getElementById(next === 'hire' ? 'px-tab-hire' : 'px-tab-cand'); if (t) t.focus(); }, 0);
+    };
+    this.menuHire = function (e) { if (e && e.preventDefault) e.preventDefault(); self.goPage('home', { aud: 'hire' }); };   // menu Home: go back to the homepage from any page
+    this.menuCand = function () { self.closeNow(); self.setAud('cand'); };
+
+    /* Side panels */
+    this.openOnprem = function () { self.open('onprem'); };
+    this.openServices = function () { self.open('services'); };
+    this.openIndustries = function () { self.goPage('expertise'); };
+    this.openProcess = function () { self.goPage('process'); };
+    this.openEnquiry = function () { self.goPage('contact', { model: 'Not sure yet', sent: false, errors: {} }); };
+    this.openMenu = function () { self.open('menu'); };
+    this.enquireOnprem = function () { self.goPage('contact', { model: 'Recruiter On-Premise', sent: false, errors: {} }); };
+    this.pickOnprem = function () { self.setState({ model: 'Recruiter On-Premise' }); };
+    this.pickServices = function () { self.setState({ model: 'Recruitment Services' }); };
+    this.enquireServices = function () { self.goPage('contact', { model: 'Recruitment Services', sent: false, errors: {} }); };
+    this.onModel = function (e) { self.setState({ model: e.target.value }); };
+
+    /* Hero depth: photo and trust cards shift a few pixels with the pointer (no loops, off for reduced motion / touch) */
+    this.canParallax = function () {
+      try { return window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.innerWidth >= 1024; } catch (e) { return false; }
+    };
+    this.onHeroMove = function (e) {
+      if (!self.canParallax()) return;
+      var stage = document.querySelector('.px-stage3d');
+      if (!stage) return;
+      var r = e.currentTarget.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      cancelAnimationFrame(self.parRaf);
+      self.parRaf = requestAnimationFrame(function () {
+        stage.style.transform = 'rotateY(' + (x * 11).toFixed(2) + 'deg) rotateX(' + (-y * 8).toFixed(2) + 'deg)';
+      });
+    };
+    this.onHeroLeave = function () {
+      cancelAnimationFrame(self.parRaf);
+      var stage = document.querySelector('.px-stage3d');
+      if (stage) stage.style.transform = '';
+    };
+
+    /* Candidate form validation (shared by blur, typing and submit) */
+    var CAND_MAP = { cname: 'name', func: 'func', cphone: 'phone', cemail: 'email' };
+    this.candCheck = function (k, raw, file) {
+      var v = String(raw || '').trim();
+      if (k === 'name') {
+        if (!v) return 'Please enter your name.';
+        if (v.length < 2) return 'Name should be at least 2 characters.';
+        if (!/^[A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F .'-]*$/.test(v)) return 'Please use letters only (spaces, dots, apostrophes and hyphens are fine).';
+        return '';
+      }
+      if (k === 'func') {
+        if (!v) return 'Please tell us the function you want to work in.';
+        if (v.length < 2) return 'Please enter at least 2 characters.';
+        if (!/^[A-Za-z][A-Za-z0-9 &\/,().+-]*$/.test(v)) return 'Please use letters, for example HR, Finance or Sales.';
+        return '';
+      }
+      if (k === 'phone') {
+        if (!v) return 'Please enter your mobile number.';
+        if (/[^0-9+\s()-]/.test(v)) return 'Phone number can contain digits only.';
+        var d = v.replace(/\D/g, '');
+        if (d.length === 12 && d.indexOf('91') === 0) d = d.slice(2);
+        else if (d.length === 11 && d.charAt(0) === '0') d = d.slice(1);
+        if (d.length !== 10) return 'Please enter a valid 10-digit mobile number.';
+        if (!/^[6-9]/.test(d)) return 'Mobile number should start with 6, 7, 8 or 9.';
+        return '';
+      }
+      if (k === 'email') {
+        if (!v) return 'Please enter your email address.';
+        if (v.length > 100 || !/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(v) || /\.\./.test(v)) return 'Please enter a valid email address, for example name@example.com.';
+        return '';
+      }
+      if (k === 'cv') {
+        if (!file) return 'Please attach your CV.';
+        if (!/\.(pdf|docx?)$/i.test(file.name)) return 'Please attach a PDF or Word file (.pdf, .doc or .docx).';
+        if (!file.size) return 'This file looks empty. Please choose another file.';
+        if (file.size > 5 * 1024 * 1024) return 'Please attach a file smaller than 5 MB.';
+        return '';
+      }
+      return '';
+    };
+    this.setCandErr = function (k, msg) {
+      var ce = Object.assign({}, self.state.cErr);
+      if (msg) ce[k] = msg; else delete ce[k];
+      if ((self.state.cErr || {})[k] !== ce[k]) self.setState({ cErr: ce });
+    };
+    this.onCandBlur = function (e) {
+      var k = CAND_MAP[e.target.name]; if (!k) return;
+      if (!String(e.target.value || '').trim()) return;   // don't nag on empty fields until submit
+      self.setCandErr(k, self.candCheck(k, e.target.value));
+    };
+    this.onCandInput = function (e) {
+      var k = CAND_MAP[e.target.name]; if (!k || !(self.state.cErr || {})[k]) return;
+      self.setCandErr(k, self.candCheck(k, e.target.value));   // re-check while correcting
+    };
+    this.onCandFile = function (e) {
+      var f = e.target.files && e.target.files[0];
+      var msg = f ? self.candCheck('cv', '', f) : '';
+      var ce = Object.assign({}, self.state.cErr); if (msg) ce.cv = msg; else delete ce.cv;
+      self.setState({ cvName: f ? f.name : '', cErr: ce });
+    };
+    this.onCandSubmit = function (e) {
+      e.preventDefault();
+      var form = e.currentTarget;
+      var g = function (n) { var el = form.elements[n]; return el ? String(el.value || '').trim() : ''; };
+      var v = { name: g('cname'), func: g('func'), phone: g('cphone'), email: g('cemail') };
+      var cvEl = form.elements.cv, file = cvEl && cvEl.files ? cvEl.files[0] : null;
+      var er = {};
+      ['name', 'func', 'phone', 'email'].forEach(function (k) { var m = self.candCheck(k, v[k]); if (m) er[k] = m; });
+      var cm = self.candCheck('cv', '', file); if (cm) er.cv = cm;
+      var keys = Object.keys(er);
+      if (keys.length) {
+        self.setState({ cErr: er }, function () { var el = document.getElementById('px-c-' + keys[0]); if (el) el.focus(); });
+        return;
+      }
+      var endpoint = window.PM_CONFIG && window.PM_CONFIG.CV_FORM_ENDPOINT;
+      if (!endpoint || endpoint.indexOf('https://') !== 0) {
+        alert('CV submission is not configured yet. Please contact the website administrator.');
+        return;
+      }
+      var payload = new FormData();
+      payload.append('name', v.name);
+      payload.append('function', v.func);
+      payload.append('phone', v.phone);
+      payload.append('email', v.email);
+      payload.append('cv', file, file.name);
+      payload.append('_subject', 'New People-Mint CV submission');
+      fetch(endpoint, { method: 'POST', body: payload, headers: { 'Accept': 'application/json' } })
+        .then(function (response) {
+          if (!response.ok) throw new Error('Submission service returned HTTP ' + response.status);
+          self.setState({ cSent: true, cErr: {}, cName: v.name.split(/\\s+/)[0] });
+        })
+        .catch(function (error) {
+          console.error('CV submission failed:', error);
+          alert('Your CV could not be submitted. Please try again later or contact People-Mint directly.');
+        });
+    };
+
+    this.onSubmit = function (e) {
+      e.preventDefault();
+      var form = e.currentTarget;
+      var g = function (n) { var el = form.elements[n]; return el ? String(el.value || '').trim() : ''; };
+      var v = { name: g('name'), company: g('company'), email: g('email'), phone: g('phone'), details: g('details') };
+      var er = {};
+      if (!v.name) er.name = 'Please enter your name.';
+      if (!v.company) er.company = 'Please enter your company name.';
+      if (!v.email) er.email = 'Please enter your work email address.';
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email)) er.email = 'Please enter a valid email address, for example name@company.com.';
+      var digits = v.phone.replace(/\D/g, '');
+      if (!v.phone) er.phone = 'Please enter a phone number.';
+      else if (digits.length < 10 || digits.length > 13) er.phone = 'Please enter a valid phone number with at least 10 digits.';
+      if (!v.details) er.details = 'Please share a few hiring details, such as the roles you need.';
+      var keys = Object.keys(er);
+      if (keys.length) {
+        self.setState({ errors: er }, function () { var el = document.getElementById('px-f-' + keys[0]); if (el) el.focus(); });
+        return;
+      }
+      self.setState({ sent: true, errors: {}, sentName: v.name.split(/\s+/)[0], sentModel: self.state.model }, self.state.page === 'contact' ? null : self.focusFirst);
+    };
+
+    /* No-scroll AND full-width. The page is laid out on a canvas whose width is chosen
+       so that, after scaling down to fit the window height, it lands at exactly the full
+       window width — so it always fills the width edge-to-edge and never scrolls. On a
+       tall-enough window it sits at 1:1, full width. Phones/tablets use the stacked flow. */
+    this.fit = function () {
+      var root = document.querySelector('.px');
+      if (!root) return;
+      var W = window.innerWidth, H = window.innerHeight, de = document.documentElement;
+      root.style.transform = 'none';
+      root.style.transformOrigin = '';
+      var tpEl = document.querySelector('.pm-tp');
+      if (tpEl) { tpEl.style.paddingTop = ''; tpEl.style.paddingBottom = ''; }
+      root.style.marginBottom = '';
+      root.style.zoom = '';
+      var scEl = document.querySelector('.px-sc');
+      var scaleScene = function () {
+        if (!scEl) return;
+        var k = Math.min(scEl.clientWidth, 580) / 600;
+        // hero is designed for a 2112px-wide canvas; narrower canvases (16:9 screens) get the same layout scaled down
+        var Wl = root.offsetWidth, hs = Math.min(1, Wl / 2112);
+        root.style.setProperty('--hs', hs.toFixed(4));
+        var z = k * 1.23 * hs;   // orbit drawn 20% larger than the old layout, as in the reference design
+        var st0 = scEl.firstElementChild;
+        st0.style.left = ''; st0.style.top = ''; st0.style.transform = 'none';
+        scEl.style.height = Math.round(420 * k) + 'px';
+        var rr = root.getBoundingClientRect(), sr = scEl.getBoundingClientRect(), rs = rr.width / Wl || 1;
+        var ox = (sr.left - rr.left) / rs, oy = (sr.top - rr.top) / rs;
+        var tx = (Wl - 565 * hs) - ox - 300 * z, ty = 318 - oy - 210 * z;   // ring centre: anchored to the right edge, same height as the design
+        st0.style.transform = 'translate(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px) scale(' + z.toFixed(4) + ')';
+      };
+      if (W < 1024) {
+        if (scEl) {
+          var st = scEl.firstElementChild;
+          scEl.style.height = ''; st.style.transform = ''; st.style.left = ''; st.style.top = '';
+          var cw = scEl.clientWidth, k;
+          if (W > 600) {   // tablet: scale the whole orbit (boxes stick out ~74px each side) to the column width
+            k = Math.min(1.1, cw / 760);
+            st.style.transform = 'scale(' + k + ')';
+            st.style.left = Math.round((cw - 600 * k) / 2) + 'px';
+            st.style.top = Math.round(10 * k) + 'px';
+            scEl.style.height = Math.round(445 * k) + 'px';
+          } else {         // phone: compact 360x420 orbit scaled to the screen width
+            k = Math.min(1.25, cw / 360);
+            st.style.transform = 'scale(' + k + ')';
+            st.style.left = Math.round((cw - 360 * k) / 2) + 'px';
+            st.style.top = Math.round(6 * k) + 'px';
+            scEl.style.height = Math.round(432 * k) + 'px';
+          }
+        }
+        root.style.position = ''; root.style.left = ''; root.style.top = '';
+        root.style.width = ''; root.style.height = '';
+        de.style.overflow = ''; de.style.overflowX = '';
+        return;
+      }
+      de.style.overflow = 'hidden';
+      de.style.overflowX = 'hidden';
+      root.style.position = 'absolute';
+      root.style.left = '0'; root.style.top = '0';
+      // Find a canvas width DW such that scaling by H/measured-height fills W.
+      var DW = W, s = 1;
+      for (var i = 0; i < 10; i++) {
+        root.style.width = DW + 'px';
+        root.style.height = 'auto';
+        scaleScene();
+        var NH = root.scrollHeight;
+        if (H / NH >= 1) { DW = W; s = 1; break; }   // fits at this width, no shrink
+        s = H / NH;
+        var next = W / s;                            // widen so the shrunk canvas fills W
+        if (Math.abs(next - DW) < 2) { DW = next; break; }
+        DW = next;
+      }
+      root.style.width = DW + 'px';
+      root.style.height = 'auto';
+      scaleScene();
+      var FH = root.scrollHeight;
+      s = Math.min(1, H / FH);
+      var key = W + 'x' + H;
+      var shared = false;
+      if (self.state.page === 'home') { self.homeS = s; self.homeKey = key; }
+      if (self.state.page !== 'home' && self.homeS && self.homeKey === key && self.homeS < s) {
+        // other pages use the homepage's scale so every page shows text at the same size,
+        // as long as the page still fits the screen at that scale
+        var hDW = W / self.homeS;
+        root.style.width = hDW + 'px';
+        var hFH = root.scrollHeight;
+        if (hFH * self.homeS <= H + 1) {
+          s = self.homeS; DW = hDW; shared = true;
+          var extra = H / s - hFH;              // spare height: share it above and below the page content
+          if (tpEl && extra > 4) {
+            var cs = getComputedStyle(tpEl);
+            tpEl.style.paddingTop = (parseFloat(cs.paddingTop) + extra * 0.45) + 'px';
+            tpEl.style.paddingBottom = (parseFloat(cs.paddingBottom) + extra * 0.55) + 'px';
+          }
+          FH = Math.max(root.scrollHeight, H / s);
+        }
+        else { root.style.width = DW + 'px'; FH = root.scrollHeight; }
+      }
+      root.style.height = FH + 'px';
+      root.style.transformOrigin = '0 0';
+      root.style.transform = 'scale(' + s + ')';
+      root.style.left = Math.max(0, (W - DW * s) / 2) + 'px';
+      root.style.top = Math.max(0, (H - FH * s) / 2) + 'px';
+    };
+    this.onResize = function () {
+      cancelAnimationFrame(self.fitRaf);
+      self.fitRaf = requestAnimationFrame(self.fit);
+    };
+  }
+
+  rotTick(first) {
+    // all lines loop in order; each line has its own colour (Component.ROT_COL)
+    var self = this;
+    var hold = first ? 5000 : (this.state.rot % Component.ROT.length === 0 ? 4200 : 3800);   // opening line gets extra time once the page is visible
+    this.rotT = setTimeout(function () {
+      self.setState({ rotOut: true });                       // old phrase fades up and out
+      self.rotT = setTimeout(function () {                   // short pause, then the next one rises in
+        self.setState({ rot: (self.state.rot + 1) % Component.ROT.length, rotOut: false }, function () { self.rotTick(); });
+      }, 520);
+    }, hold);
+  }
+
+  startRot() {   // begins only after the page has loaded and its entrance animation has played
+    if (this._rotStarted) return;
+    this._rotStarted = true;
+    if (Component.ROT.length < 2) return;   // a single headline stays put
+    this.rotTick(true);
+  }
+
+  componentDidMount() {
+    // card spotlight: keep the glow centred on the mouse (positions are in the card's own, unscaled units)
+    var SPOT = '.px-card,.pm-ab-card,.pm-ex-tile,.pm-hw-flow,.pm-hw-card,.pm-profile,.pm-ab-goal,.pm-ex-ben,.pm-ct-model';
+    this.onSpot = function (e) {
+      var el = e.target && e.target.closest ? e.target.closest(SPOT) : null;
+      if (!el) return;
+      var r = el.getBoundingClientRect(), k = el.offsetWidth ? r.width / el.offsetWidth : 1;
+      el.style.setProperty('--mx', ((e.clientX - r.left) / k) + 'px');
+      el.style.setProperty('--my', ((e.clientY - r.top) / k) + 'px');
+    };
+    if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) document.addEventListener('mousemove', this.onSpot, { passive: true });
+    var selfR = this;
+    this._rotFallback = setTimeout(function () { selfR.startRot(); }, 4000);   // safety net if the reveal never fires
+    if (!document.querySelector('meta[name="viewport"]')) {
+      var vm = document.createElement('meta');
+      vm.name = 'viewport';
+      vm.content = 'width=device-width, initial-scale=1';
+      document.head.appendChild(vm);
+    }
+    document.addEventListener('focusin', this.onFocusIn);
+    window.addEventListener('resize', this.onResize);
+    this.fit();
+    var self = this;
+    var reveal = function () {
+      if (self._revealed) return;
+      self._revealed = true;
+      self.fit();
+      var root = document.querySelector('.px');
+      if (root) { void root.offsetWidth; root.classList.add('px-ready'); }
+      self.startRot();
+    };
+    // Reveal once layout is settled: after fonts load (stable text metrics) and the
+    // image has had a tick to decode, so the entrance plays from a stable, scaled page.
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () { self.fit(); requestAnimationFrame(reveal); });
+    }
+    setTimeout(this.fit, 400);
+    setTimeout(reveal, 650);
+    // Re-fit whenever the content height changes (audience switch, form errors, thank-you note)
+    if (window.ResizeObserver) {
+      this.ro = new ResizeObserver(this.onResize);
+      ['.px-stage', '.px-hero', '.px-aud'].forEach(function (q) { var el = document.querySelector(q); if (el) self.ro.observe(el); });
+    }
+  }
+
+  /* Count-up: reads each final number from the markup, counts up once as its item appears, ends on the exact value. */
+  startCounts() {
+    var reduce = false;
+    try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    if (reduce) return;
+    var els = Array.prototype.slice.call(document.querySelectorAll('.px-scene [data-count]'));
+    els.forEach(function (el, i) {
+      var finalText = el.textContent;
+      var target = parseInt(finalText, 10);
+      if (!target) return;
+      el.textContent = '0';
+      var start = function () {
+        var t0 = null, dur = 650;
+        var step = function (t) {
+          if (t0 === null) t0 = t;
+          var p = Math.min(1, (t - t0) / dur);
+          var eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = p < 1 ? String(Math.round(target * eased)) : finalText;
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      };
+      setTimeout(start, 440 + i * 90);
+    });
+  }
+
+  componentDidUpdate(prevProps, prevState) {
+    if (prevState && (prevState.page !== this.state.page || prevState.aud !== this.state.aud || prevState.cErr !== this.state.cErr || prevState.cSent !== this.state.cSent)) {
+      var f = this.fit; f(); requestAnimationFrame(f); setTimeout(f, 120); setTimeout(f, 400);
+    }
+  }
+
+  componentWillUnmount() {
+    document.removeEventListener('mousemove', this.onSpot);
+    clearTimeout(this.rotT); clearTimeout(this._rotFallback);
+    document.removeEventListener('focusin', this.onFocusIn);
+    window.removeEventListener('resize', this.onResize);
+    if (this.ro) this.ro.disconnect();
+    document.documentElement.style.overflow = '';
+    document.documentElement.style.overflowX = '';
+    clearTimeout(this.closeT);
+    clearInterval(this.carTimer);
+    document.body.style.overflow = '';
+  }
+
+  renderVals() {
+    var s = this.state, p = s.panel, er = s.errors || {};
+    var field = function (k) {
+      return { err: er[k] || '', has: !!er[k], inv: er[k] ? 'true' : 'false', desc: er[k] ? 'px-e-' + k : undefined };
+    };
+    var hire = s.aud === 'hire';
+    var ce = s.cErr || {};
+    var cfield = function (k) { return { err: ce[k] || '', has: !!ce[k], inv: ce[k] ? 'true' : 'false', desc: ce[k] ? 'px-ce-' + k : undefined }; };
+    var idx = s.slide || 0, cs = this.slides[idx], tot = this.slides.length;
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    var dc = function (i) { return 'px-dot' + (i === idx ? ' is-on' : ''); };
+    var anim = s.flip ? 'px-anim-b' : 'px-anim-a';
+    var fanim = s.flip ? 'px-orb-b' : 'px-orb-a';
+    return {
+      slide: idx,
+      kicker: cs.kick, counter: pad(idx + 1) + ' / ' + pad(tot),
+      metricMain: cs.main, metricSuf: cs.suf, metricCls: cs.word ? 'word' : '',
+      slideLabel: cs.label, slideSub: cs.sub, figCap: cs.cap,
+      showAction: !!cs.action, actionLabel: cs.action || '',
+      actionFn: cs.fn === 'openIndustries' ? this.openIndustries : (cs.fn === 'openProcess' ? this.openProcess : this.openEnquiry),
+      typeAnim: anim, orbitAnim: fanim, photoCls: 'pS' + idx,
+      liveText: 'Highlight ' + (idx + 1) + ' of ' + tot + ': ' + cs.label,
+      dot0: dc(0), dot1: dc(1), dot2: dc(2), dot3: dc(3), dot4: dc(4),
+      go0: this.go0, go1: this.go1, go2: this.go2, go3: this.go3, go4: this.go4,
+      carEnter: this.carEnter, carLeave: this.carLeave,
+      isS0: idx === 0, isS1: idx === 1, isS2: idx === 2, isS3: idx === 3, isS4: idx === 4,
+      isHire: hire, isCand: !hire,
+      hireSel: hire ? 'true' : 'false', candSel: hire ? 'false' : 'true',
+      hireTabIndex: hire ? 0 : -1, candTabIndex: hire ? -1 : 0,
+      switchClass: 'px-switch' + (hire ? '' : ' is-cand'),
+      panelLabel: hire ? 'px-tab-hire' : 'px-tab-cand',
+      navModels: 'px-navlink' + (hire && !p && s.page === 'home' ? ' is-active' : ''),
+      rotText: Component.ROT[(s.rot || 0) % Component.ROT.length],
+      rotClass: 'px-rot-i ' + Component.ROT_COL[(s.rot || 0) % Component.ROT.length] + Component.ROT_FIT[(s.rot || 0) % Component.ROT.length] + ((s.rot || 0) % 2 ? ' anim-b' : '') + (s.rotOut ? ' is-out' : ''),
+      headbarClass: 'px-headbar px-in d0' + (s.page === 'home' ? ' is-home' : ''),
+      isHome: s.page === 'home', isTeam: s.page === 'team', isProcPage: s.page === 'process', isExPage: s.page === 'expertise', isCtPage: s.page === 'contact', isAbPage: s.page === 'about', openAbout: this.openAbout,
+      navAb: 'px-navlink' + (s.page === 'about' && !p ? ' is-active' : ''),
+      showPageForm: s.page === 'contact' && !s.sent, showPageSuccess: s.page === 'contact' && s.sent,
+      pickOnprem: this.pickOnprem, pickServices: this.pickServices,
+      ctOnClass: 'pm-ct-model' + (s.model === 'Recruiter On-Premise' ? ' is-on' : ''), ctOnPressed: s.model === 'Recruiter On-Premise' ? 'true' : 'false',
+      ctSvClass: 'pm-ct-model pm-ct-model-b' + (s.model === 'Recruitment Services' ? ' is-on' : ''), ctSvPressed: s.model === 'Recruitment Services' ? 'true' : 'false',
+      navCt: 'px-navlink' + (s.page === 'contact' ? ' is-active' : ''),
+      openTeam: this.openTeam, goHomeHire: this.goHomeHire,
+      teamCtaClass: 'px-btn px-header-cta' + (s.page === 'team' ? ' is-current' : ''),
+      navCareers: 'px-navlink' + (!hire && !p ? ' is-active' : ''),
+      navInd: 'px-navlink' + (s.page === 'expertise' && !p ? ' is-active' : ''),
+      navProc: 'px-navlink' + (s.page === 'process' && !p ? ' is-active' : ''),
+      isOpen: !!p,
+      showOnprem: p === 'onprem', showServices: p === 'services',
+      showIndustries: p === 'industries', showProcess: p === 'process',
+      showForm: p === 'enquiry' && !s.sent, showSuccess: p === 'enquiry' && s.sent,
+      showMenu: p === 'menu',
+      menuExpanded: p === 'menu' ? 'true' : 'false',
+      backdropClass: 'px-backdrop' + (s.closing ? ' is-closing' : ''),
+      drawerClass: 'px-drawer' + (p === 'industries' || p === 'process' ? ' is-wide' : ''),
+      model: s.model, sentName: s.sentName, sentModel: s.sentModel,
+      detailsDesc: 'px-h-details' + (er.details ? ' px-e-details' : ''),
+      f: { name: field('name'), company: field('company'), email: field('email'), phone: field('phone'), details: field('details') },
+      toHire: this.toHire, toCand: this.toCand, onSwitchKey: this.onSwitchKey,
+      menuHire: this.menuHire, menuCand: this.menuCand,
+      openOnprem: this.openOnprem, openServices: this.openServices,
+      openIndustries: this.openIndustries, openProcess: this.openProcess,
+      openEnquiry: this.openEnquiry, openMenu: this.openMenu,
+      enquireOnprem: this.enquireOnprem, enquireServices: this.enquireServices,
+      close: this.close, onBackdrop: this.onBackdrop, onKey: this.onKey,
+      onModel: this.onModel, onSubmit: this.onSubmit,
+      cf: { name: cfield('name'), func: cfield('func'), phone: cfield('phone'), email: cfield('email'), cv: cfield('cv') },
+      showCandForm: !s.cSent, showCandOk: !!s.cSent, candName: s.cName,
+      cvLabel: s.cvName || 'Attach PDF or Word, up to 5 MB',
+      onCandSubmit: this.onCandSubmit, onCandFile: this.onCandFile, onCandBlur: this.onCandBlur, onCandInput: this.onCandInput,
+      onHeroMove: this.onHeroMove, onHeroLeave: this.onHeroLeave
+    };
+  }
+}
+Component.ROT = [
+  '95%+ quality guarantee.',
+  'Not just the next one.',
+  'Days, not months.',
+  'One partner, end to end.'
+];
+Component.ROT_COL = ['c-blue', 'c-blue', 'c-green', 'c-orange'];
+Component.ROT_FIT = [' is-long', ' is-long', ' is-long', ' is-long'];   // longest line shown a touch smaller so it stays on one line
+</script>
+
+
+</body></html>
