@@ -1,18 +1,9 @@
 const Busboy = require("busboy");
-const nodemailer = require("nodemailer");
+const { escapeHtml, setCors, getMailConfig, sendEmail } = require("./_mailer");
 
 const MAX_FILE_BYTES = 4.5 * 1024 * 1024; // Matches Vercel Hobby payload limit (4.5 MB)
 const ALLOWED_EXT_RE = /\.(pdf|docx?)$/i;
 const EMAIL_RE = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
-
-function escapeHtml(str) {
-  return String(str || "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
 
 function sanitizeFilename(name) {
   const base = String(name || "cv.pdf").split(/[\\/]/).pop() || "cv.pdf";
@@ -28,15 +19,6 @@ function normalizePhone(raw) {
   else if (d.length === 11 && d.startsWith("0")) d = d.slice(1);
   if (d.length !== 10 || !/^[6-9]/.test(d)) return null;
   return v;
-}
-
-function setCors(req, res) {
-  const origin = req.headers.origin;
-  const allowedOrigin = process.env.ALLOWED_ORIGIN || origin || "*";
-  res.setHeader("Access-Control-Allow-Origin", allowedOrigin);
-  res.setHeader("Vary", "Origin");
-  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
-  res.setHeader("Access-Control-Allow-Headers", "Accept, Content-Type");
 }
 
 function parseMultipart(req) {
@@ -123,7 +105,8 @@ function parseMultipart(req) {
       extraFile = true;
     });
 
-    busboy.on("error", () => {
+    busboy.on("error", (err) => {
+      console.error("Busboy error:", err && err.message ? err.message : err);
       fail("Could not parse form data.", 400);
     });
 
@@ -139,11 +122,20 @@ function parseMultipart(req) {
       resolve({ fields, file });
     });
 
-    req.on("error", () => {
+    req.on("error", (err) => {
+      console.error("Request stream error:", err && err.message ? err.message : err);
       fail("Upload stream was interrupted.", 400);
     });
 
-    req.pipe(busboy);
+    if (Buffer.isBuffer(req.rawBody)) {
+      busboy.end(req.rawBody);
+    } else if (Buffer.isBuffer(req.body)) {
+      busboy.end(req.body);
+    } else if (typeof req.body === "string") {
+      busboy.end(Buffer.from(req.body, "utf8"));
+    } else {
+      req.pipe(busboy);
+    }
   });
 }
 
@@ -183,23 +175,6 @@ function validateSubmission(fields, file) {
   };
 }
 
-function getMailConfig() {
-  const user = (process.env.SMTP_USER || "").trim();
-  const pass = (process.env.SMTP_PASS || "").trim();
-  const to = (process.env.RECEIVER_EMAIL || "").trim();
-  const host = (process.env.SMTP_HOST || "smtp.gmail.com").trim();
-  const port = Number(process.env.SMTP_PORT || 465);
-  const secure = process.env.SMTP_SECURE
-    ? process.env.SMTP_SECURE === "true"
-    : port === 465;
-
-  if (!user || !pass || !to) {
-    return null;
-  }
-
-  return { user, pass, to, host, port, secure };
-}
-
 async function handler(req, res) {
   setCors(req, res);
 
@@ -212,8 +187,7 @@ async function handler(req, res) {
     return res.status(405).json({ ok: false, error: "Method not allowed." });
   }
 
-  const mailCfg = getMailConfig();
-  if (!mailCfg) {
+  if (!getMailConfig()) {
     console.error("CV dispatcher misconfigured: missing SMTP_USER, SMTP_PASS, or RECEIVER_EMAIL.");
     return res.status(500).json({
       ok: false,
@@ -235,19 +209,6 @@ async function handler(req, res) {
   if (error) {
     return res.status(400).json({ ok: false, error });
   }
-
-  const transporter = nodemailer.createTransport({
-    host: mailCfg.host,
-    port: mailCfg.port,
-    secure: mailCfg.secure,
-    auth: {
-      user: mailCfg.user,
-      pass: mailCfg.pass,
-    },
-    connectionTimeout: 10000,
-    greetingTimeout: 10000,
-    socketTimeout: 15000,
-  });
 
   const textBody = [
     "New People-Mint CV Submission",
@@ -274,11 +235,9 @@ async function handler(req, res) {
   `;
 
   try {
-    await transporter.sendMail({
-      from: `"People-Mint Careers" <${mailCfg.user}>`,
-      to: mailCfg.to,
-      replyTo: data.email,
+    await sendEmail({
       subject: data.subject,
+      replyTo: data.email,
       text: textBody,
       html: htmlBody,
       attachments: [
